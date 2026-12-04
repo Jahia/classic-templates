@@ -102,6 +102,21 @@
   background: none;
   accent-color: var(--ctpl-color-action);
 }
+/* A checkbox field with a single option (a consent box) has no group item: Formidable renders the
+   input, its label, the help and later the validation message straight in the field group. The box
+   goes beside its label, centred on the first line of text; help and message take the full row. */
+.ctpl-addon .fmdb-form-group:has(> .fmdb-form-control:is([type="radio"], [type="checkbox"])) {
+  grid-template-columns: auto 1fr;
+  column-gap: var(--ctpl-space-2);
+}
+.ctpl-addon .fmdb-form-group > .fmdb-form-control:is([type="radio"], [type="checkbox"]) {
+  margin-block-start: calc((1lh - 1.25em) / 2);
+}
+.ctpl-addon
+  .fmdb-form-group:has(> .fmdb-form-control:is([type="radio"], [type="checkbox"]))
+  > :not(.fmdb-form-control, .fmdb-checkbox-label, .fmdb-radio-label) {
+  grid-column: 1 / -1;
+}
 .ctpl-addon .fmdb-message-success {
   padding: var(--ctpl-space-4);
   border-radius: var(--ctpl-radius-md);
