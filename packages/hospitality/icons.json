@@ -1,0 +1,19 @@
+{
+  "ink": "#1F2A44",
+  "out": "settings/content-types-icons",
+  "icons": {
+    "cthsmix:component": "hotel",
+    "cths:amenity": "badge-check",
+    "cths:property": "hotel",
+    "cths:roomType": "bed-double",
+    "cths:offer": "ticket-percent",
+    "cths:offerList": "tags",
+    "cths:outlet": "utensils",
+    "cths:serviceHours": "clock",
+    "cths:functionRoom": "presentation",
+    "cths:capacityChart": "table",
+    "cths:store": "store",
+    "cths:storeDirectory": "map",
+    "cths:bookingBar": "calendar-search"
+  }
+}

@@ -23,3 +23,8 @@
       - 'js:mvn:org.jahia.modules.javascript/classic-media/LATEST/tgz'
   autoStart: true
   uninstallPreviousVersion: true
+
+- installBundle:
+      - 'js:mvn:org.jahia.modules.javascript/classic-hospitality/LATEST/tgz'
+  autoStart: true
+  uninstallPreviousVersion: true

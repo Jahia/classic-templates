@@ -1,0 +1,25 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A promotion, stored in a content folder: its own page and a card in offer lists. Two periods:
+// the sale (saleStarts to saleEnds, when the offer is shown and can be bought) and the validity
+// (validFrom to validTo, when it can be used: a Ramadan buffet sold in December for February). An
+// offer is listed only during its sale and never after its validity. It applies to one or more
+// properties and, for dining, to one outlet. terms is the small print.
+[cths:offer] > jnt:content, mix:title, jmix:mainResource, jmix:editorialContent, cthsmix:component, ctplmix:listable, ctplmix:media, ctplmix:cta, cthsmix:price
+ - kind (string, choicelist[resourceBundle]) = 'stay' autocreated < 'stay', 'dining', 'package', 'voucher', 'event', 'wedding', 'meeting', 'other'
+ - teaser (string, textarea) i18n
+ - body (string, richtext) i18n
+ - properties (weakreference, picker[type='editorial']) multiple < 'cths:property'
+ - outlet (weakreference, picker[type='editorial']) < 'cths:outlet'
+ - saleStarts (date, datepicker)
+ - saleEnds (date, datepicker)
+ - validFrom (date, datepicker)
+ - validTo (date, datepicker)
+ - terms (string, richtext) i18n

@@ -1,0 +1,21 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A restaurant, cafe, bar, lounge or spa of a property, stored in a content folder: its own page and
+// a card. Opening hours are child items (cths:serviceHours, one per service: breakfast, lunch...),
+// so the page and the schema.org entity read the same structured hours; hoursNote holds what they
+// cannot say ("Closed on public holidays"). location is where it is in the building.
+[cths:outlet] > jnt:content, mix:title, jmix:mainResource, jmix:editorialContent, cthsmix:component, ctplmix:listable, ctplmix:media, ctplmix:cta, cthsmix:contact, cthsmix:ofProperty orderable
+ - kind (string, choicelist[resourceBundle]) = 'restaurant' autocreated < 'restaurant', 'cafe', 'bar', 'lounge', 'spa', 'other'
+ - cuisine (string) i18n
+ - location (string) i18n
+ - teaser (string, textarea) i18n
+ - body (string, richtext) i18n
+ - hoursNote (string) i18n
+ + * (cths:serviceHours)

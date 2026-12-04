@@ -1,0 +1,17 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A shop, restaurant or service of a mall, stored in a content folder. Its sector is a Jahia
+// category (j:defaultCategory, never a field of the type), its floor a short code as signposted
+// ("L1", "G"), its lot the unit number. The image is the logo; the call to action its own website.
+[cths:store] > jnt:content, mix:title, jmix:editorialContent, cthsmix:component, ctplmix:listable, ctplmix:media, ctplmix:cta, cthsmix:contact, cthsmix:ofProperty
+ - floor (string)
+ - lot (string)
+ - hours (string) i18n
+ - teaser (string, textarea) i18n
