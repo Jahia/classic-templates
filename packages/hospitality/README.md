@@ -63,6 +63,14 @@ in the visitor's language ("Monday to Friday: 12:00 PM to 2:30 PM") and writes t
 opening hours in its JSON-LD. **Hours note** holds what the services cannot say ("Closed for lunch on
 public holidays").
 
+### Function rooms
+
+A function room has a capacity for each seating layout it offers: theatre, classroom, banquet,
+cluster (tables in small groups, for workshops), reception (standing), boardroom, hollow square and
+U-shape. Leave a layout empty when the room is not offered that way. The card shows the largest
+capacity ("Up to 800 guests"); the capacity chart has a column for each layout at least one of its
+rooms offers, and shows the area and dimensions columns only when at least one room has them.
+
 ### Store directory
 
 The server renders every store, so visitors without JavaScript, search engines and AI crawlers read

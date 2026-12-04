@@ -18,6 +18,7 @@
  - theatre (long) < '[1,)'
  - classroom (long) < '[1,)'
  - banquet (long) < '[1,)'
+ - cluster (long) < '[1,)'
  - reception (long) < '[1,)'
  - boardroom (long) < '[1,)'
  - hollowSquare (long) < '[1,)'

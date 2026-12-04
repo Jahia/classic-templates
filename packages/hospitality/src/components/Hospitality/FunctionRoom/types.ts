@@ -7,6 +7,7 @@ export interface Props {
   "theatre"?: number;
   "classroom"?: number;
   "banquet"?: number;
+  "cluster"?: number;
   "reception"?: number;
   "boardroom"?: number;
   "hollowSquare"?: number;

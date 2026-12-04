@@ -47,6 +47,12 @@ Mixins: `cthsmix:component` (> `ctplmix:component`), `cthsmix:pageComponent` (> 
   outlets, offers, meeting rooms and stores point at it (`containedInPlace`, `offeredBy`).
 - **A list scope that does not resolve shows nothing live.** A start folder or a property that is
   set but deleted or unpublished is reported in edit mode and never widens the list to the site.
+- **Seating layouts are fields, one per layout.** `cths:functionRoom` has a `long` per layout
+  (theatre, classroom, banquet, cluster, reception, boardroom, hollowSquare, uShape), and `LAYOUTS`
+  in `src/lib/select.ts` gives their order: the capacity chart's columns, the card's "up to" figure
+  and the MeetingRoom's `maximumAttendeeCapacity` all read it. A new layout is a CND field, its
+  `types.ts` entry, a `LAYOUTS` entry, EN and FR labels with a tooltip and a `layout.<name>` key in
+  every locale file.
 - **Browser scripts, not islands.** The store directory and the booking bar are server-rendered
   and enhanced by `static/js/store-directory.js` and `static/js/booking-bar.js` (the travel tools
   pattern): the directory stays readable without JavaScript, the booking bar falls back to links.

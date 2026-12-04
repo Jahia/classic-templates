@@ -8,13 +8,13 @@ import { readNumber, readString } from "../../../lib/props.js";
 import { FETCH_LIMIT, buildListQuery } from "../../../lib/query.js";
 import shared from "../../../lib/shared.module.css";
 import { buildMeetingRoomLd, buildRoomListLd } from "../../../lib/schema.js";
-import { layoutsInUse, maxCapacity, selectByProperty } from "../../../lib/select.js";
+import { factsInUse, layoutsInUse, maxCapacity, selectByProperty } from "../../../lib/select.js";
 import { CardList, type ListProps, useListStart } from "../shared/CardList.js";
 import chart from "./chart.module.css";
 
 /**
  * A capacity chart: the function rooms found under the start node (of the property chosen), A to Z,
- * in one table with a row per room and a column per seating layout that at least one room offers.
+ * in one table with a row per room and a column per fact or seating layout that at least one room fills.
  * The table scrolls sideways on a narrow screen (browsers that make a scroller keyboard-focusable let
  * keyboard users scroll it); its caption names what the figures are. The rooms
  * are also one schema.org ItemList of MeetingRooms, each with its largest capacity.
@@ -51,6 +51,7 @@ jahiaComponent(
       { propertyId, compare: new Intl.Collator(language).compare },
     );
     const layouts = layoutsInUse(rooms);
+    const facts = factsInUse(rooms);
     const id = `cths-capacity-${currentNode.getIdentifier()}`;
     return (
       <CardList
@@ -69,8 +70,8 @@ jahiaComponent(
             <thead>
               <tr>
                 <th scope="col">{t("chart.room")}</th>
-                <th scope="col">{t("functionRoom.area")}</th>
-                <th scope="col">{t("functionRoom.dimensions")}</th>
+                {facts.area && <th scope="col">{t("functionRoom.area")}</th>}
+                {facts.dimensions && <th scope="col">{t("functionRoom.dimensions")}</th>}
                 {layouts.map((layout) => (
                   <th scope="col" key={layout}>
                     {t(`layout.${layout}`)}
@@ -84,8 +85,10 @@ jahiaComponent(
                 return (
                   <tr key={room.node.getIdentifier()}>
                     <th scope="row">{room.title}</th>
-                    <td>{area ? t("functionRoom.areaValue", { area, ...RAW }) : ""}</td>
-                    <td>{room.dimensions ?? ""}</td>
+                    {facts.area && (
+                      <td>{area ? t("functionRoom.areaValue", { area, ...RAW }) : ""}</td>
+                    )}
+                    {facts.dimensions && <td>{room.dimensions ?? ""}</td>}
                     {layouts.map((layout) => {
                       const value = room.capacities[layout];
                       return (

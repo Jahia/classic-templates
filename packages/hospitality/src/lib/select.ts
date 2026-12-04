@@ -164,6 +164,7 @@ export const LAYOUTS = [
   "theatre",
   "classroom",
   "banquet",
+  "cluster",
   "reception",
   "boardroom",
   "hollowSquare",
@@ -176,6 +177,11 @@ export type Capacities = Partial<Record<Layout, number>>;
 /** The layouts at least one room offers, in chart order: the chart has no empty column. */
 export const layoutsInUse = (rooms: { capacities: Capacities }[]): Layout[] =>
   LAYOUTS.filter((layout) => rooms.some((room) => (room.capacities[layout] ?? 0) > 0));
+
+export const factsInUse = (rooms: { area?: number; dimensions?: string }[]) => ({
+  area: rooms.some((room) => (room.area ?? 0) > 0),
+  dimensions: rooms.some((room) => (room.dimensions?.trim() ?? "") !== ""),
+});
 
 /** The largest capacity of a room, whatever the layout, or undefined when it has none. */
 export const maxCapacity = (capacities: Capacities): number | undefined => {

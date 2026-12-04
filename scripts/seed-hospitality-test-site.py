@@ -341,7 +341,7 @@ def seed_function_rooms(folder, hotel):
                         i18n("jcr:title", {"en": "Function rooms", "fr": "Salles de réception"}))
     for name, title, area, dims, capacities in (
         ("grand-ballroom", {"en": "Grand Ballroom", "fr": "Grand salon"}, 600, "30 m x 20 m",
-         {"theatre": 700, "classroom": 350, "banquet": 500, "reception": 800}),
+         {"theatre": 700, "classroom": 350, "banquet": 500, "cluster": 240, "reception": 800}),
         ("meeting-room-1", {"en": "Meeting Room 1", "fr": "Salle de réunion 1"}, 60, "10 m x 6 m",
          {"theatre": 40, "classroom": 24, "boardroom": 16, "uShape": 18}),
         ("meeting-room-2", {"en": "Meeting Room 2", "fr": "Salle de réunion 2"}, 45, "9 m x 5 m",

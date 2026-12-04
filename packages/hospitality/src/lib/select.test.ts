@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  factsInUse,
   kindFilter,
   layoutsInUse,
   maxCapacity,
@@ -121,14 +122,27 @@ describe("function rooms", () => {
     expect(
       layoutsInUse([
         { capacities: { banquet: 300, theatre: 400 } },
-        { capacities: { boardroom: 12 } },
+        { capacities: { boardroom: 12, cluster: 48 } },
       ]),
-    ).toEqual(["theatre", "banquet", "boardroom"]);
+    ).toEqual(["theatre", "banquet", "cluster", "boardroom"]);
     expect(layoutsInUse([{ capacities: {} }])).toEqual([]);
+  });
+
+  it("keeps the area and dimensions columns only when a room fills them", () => {
+    expect(factsInUse([{ area: 463 }, { area: 99, dimensions: " " }])).toEqual({
+      area: true,
+      dimensions: false,
+    });
+    expect(factsInUse([{ dimensions: "30 m x 20 m" }, {}])).toEqual({
+      area: false,
+      dimensions: true,
+    });
+    expect(factsInUse([])).toEqual({ area: false, dimensions: false });
   });
 
   it("finds the largest capacity", () => {
     expect(maxCapacity({ banquet: 300, theatre: 400 })).toBe(400);
+    expect(maxCapacity({ boardroom: 12, cluster: 48 })).toBe(48);
     expect(maxCapacity({})).toBeUndefined();
   });
 });

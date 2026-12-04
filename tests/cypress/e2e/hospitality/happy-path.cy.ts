@@ -141,6 +141,7 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
                 { name: 'area', type: 'DOUBLE', value: '600' },
                 { name: 'theatre', type: 'LONG', value: '700' },
                 { name: 'banquet', type: 'LONG', value: '500' },
+                { name: 'cluster', type: 'LONG', value: '240' },
                 ref('property', hotel),
             ])
             addContent(`${folder}/meetings`, 'boardroom', 'cths:functionRoom', { 'jcr:title': same('Boardroom') }, [
@@ -278,21 +279,22 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
         })
     })
 
-    it('compares function rooms in one table, one column per layout in use', () => {
+    it('compares function rooms in one table, with no column that no room fills', () => {
         cy.visit(`${site}/home/stay.html`)
         cy.get('[data-testid="cths-capacity-chart"] thead th').then((headers) =>
             expect(headers.toArray().map((th) => th.textContent)).to.deep.eq([
                 'Room',
                 'Area',
-                'Dimensions',
                 'Theatre',
                 'Banquet',
+                'Cluster',
                 'Boardroom',
             ]),
         )
         cy.get('[data-testid="cths-capacity-chart"] tbody th').then((rows) =>
             expect(rows.toArray().map((th) => th.textContent)).to.deep.eq(['Ballroom', 'Boardroom']),
         )
+        cy.get('[data-testid="cths-capacity-chart"] tbody tr').first().find('td').eq(3).should('have.text', '240')
         entity('ItemList').its('itemListElement').should('have.length', 2)
     })
 
