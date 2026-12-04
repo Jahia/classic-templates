@@ -295,6 +295,8 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
             expect(rows.toArray().map((th) => th.textContent)).to.deep.eq(['Ballroom', 'Boardroom']),
         )
         cy.get('[data-testid="cths-capacity-chart"] tbody tr').first().find('td').eq(3).should('have.text', '240')
+        // the scroller takes the keyboard focus: Safari does not focus a scroll box on its own
+        cy.get('[data-testid="cths-capacity-chart"] table').parent().should('have.attr', 'tabindex', '0')
         entity('ItemList').its('itemListElement').should('have.length', 2)
     })
 
