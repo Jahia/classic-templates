@@ -149,12 +149,16 @@ export const dayRuns = (days: string[]): { from: string; to: string }[] => {
   const ticked = new Set(days.filter((day) => (WEEK as readonly string[]).includes(day)));
   if (ticked.size === 0 || ticked.size === WEEK.length) return [{ from: "Mo", to: "Su" }];
   const runs: { from: string; to: string }[] = [];
+  let run: { from: string; to: string } | undefined;
   for (const day of WEEK) {
-    if (!ticked.has(day)) continue;
-    const last = runs.at(-1);
-    const previous = WEEK[WEEK.indexOf(day) - 1];
-    if (last && last.to === previous) last.to = day;
-    else runs.push({ from: day, to: day });
+    if (!ticked.has(day)) {
+      run = undefined;
+    } else if (run) {
+      run.to = day;
+    } else {
+      run = { from: day, to: day };
+      runs.push(run);
+    }
   }
   return runs;
 };

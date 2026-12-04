@@ -15,7 +15,8 @@ import chart from "./chart.module.css";
 /**
  * A capacity chart: the function rooms found under the start node (of the property chosen), A to Z,
  * in one table with a row per room and a column per seating layout that at least one room offers.
- * The table scrolls sideways on a narrow screen; its caption names what the figures are. The rooms
+ * The table scrolls sideways on a narrow screen (browsers that make a scroller keyboard-focusable let
+ * keyboard users scroll it); its caption names what the figures are. The rooms
  * are also one schema.org ItemList of MeetingRooms, each with its largest capacity.
  */
 jahiaComponent(
@@ -62,7 +63,7 @@ jahiaComponent(
         })}
         missing={missing}
       >
-        <div className={chart.scroll} role="region" aria-labelledby={id} tabIndex={0}>
+        <section className={chart.scroll} aria-labelledby={id}>
           <table className={chart.table}>
             <caption id={id}>{t("chart.caption")}</caption>
             <thead>
@@ -105,7 +106,7 @@ jahiaComponent(
               })}
             </tbody>
           </table>
-        </div>
+        </section>
         <JsonLd
           data={buildRoomListLd(
             props["jcr:title"],

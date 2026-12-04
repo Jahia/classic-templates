@@ -127,9 +127,7 @@ export const OfferFull = ({ props }: { props: Props }) => {
           )}
           {title ? <h1 className={page.title}>{title}</h1> : <Untitled />}
           {state !== "onSale" && (
-            <p className={`${page.state} ${page.ended}`} role="status">
-              {t(`offer.${state}`)}
-            </p>
+            <p className={`${page.state} ${page.ended}`}>{t(`offer.${state}`)}</p>
           )}
           {props.teaser && <p className={page.lead}>{props.teaser}</p>}
           <Price amount={props.price} currency={props.currency} note={props.priceNote} large />
@@ -190,7 +188,7 @@ export const OfferCard = ({ props }: { props: Props }) => {
   const title = props["jcr:title"];
   if (!title) return <Untitled />;
   const image = readReference(currentNode, "image");
-  const place = properties.map((property) => property.title).filter(Boolean)[0];
+  const place = properties.find((property) => property.title)?.title;
   return (
     <article className={cards.card} data-testid="cths-offer-card" data-state={state}>
       <Styles />

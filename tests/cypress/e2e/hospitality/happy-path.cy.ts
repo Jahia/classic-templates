@@ -242,8 +242,9 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
     it('keeps an ended offer reachable and says it has ended', () => {
         cy.visit(`${site}/contents/hospitality/offers/ended.html`)
         cy.get('h1').should('have.length', 1).and('have.text', 'An ended offer')
-        cy.get('[data-testid="cths-offer-full"]').should('have.attr', 'data-state', 'ended')
-        cy.get('[role="status"]').should('contain.text', 'This offer has ended.')
+        cy.get('[data-testid="cths-offer-full"]')
+            .should('have.attr', 'data-state', 'ended')
+            .and('contain.text', 'This offer has ended.')
     })
 
     it('describes an offer with its sale period and its period of use', () => {

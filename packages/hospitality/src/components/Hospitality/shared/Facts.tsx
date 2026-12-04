@@ -7,7 +7,10 @@ export interface Fact {
 }
 
 export const Facts = ({ facts, className }: { facts: Fact[]; className: string }) => {
-  const shown = facts.filter((fact) => fact.value);
+  const shown = facts.filter(
+    (fact) =>
+      fact.value !== undefined && fact.value !== null && fact.value !== false && fact.value !== "",
+  );
   if (shown.length === 0) return null;
   return (
     <dl className={className}>
