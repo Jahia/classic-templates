@@ -1,0 +1,170 @@
+{
+  "editNote": {
+    "a11y": "Accessibility:"
+  },
+  "item": {
+    "noTitle": "No title in this language: this item is left out of lists and has no heading."
+  },
+  "image": {
+    "noTitle": "This image has no title in the media library, so it has no alternative text."
+  },
+  "richText": {
+    "headingsRenumbered": "This text's headings use level 1, or skip a level: they are shown renumbered so the page outline stays whole. Start the text's main parts at Heading 2 and go down one level at a time.",
+    "imageWithoutAlt": "An image in this text has no alternative text: it is ignored by screen readers.",
+    "table": "Table",
+    "tableNumbered": "Table {{number}}",
+    "tableWithoutCaption": "A table in this text has no caption: give it one so that it can be found and understood."
+  },
+  "cta": {
+    "noTarget": "No link target in this language",
+    "noLabel": "Button label missing",
+    "noLink": "This button has a label but no link: choose a page or a web address, or clear the label."
+  },
+  "price": {
+    "from": "From",
+    "fromSpoken": "From {{price}}"
+  },
+  "amenities": "Amenities",
+  "contact": {
+    "phone": "Telephone",
+    "email": "E-mail"
+  },
+  "propertyKind": {
+    "hotel": "Hotel",
+    "resort": "Resort",
+    "residence": "Serviced residence",
+    "golfResort": "Golf resort",
+    "mall": "Shopping mall",
+    "venue": "Event venue",
+    "other": "Property"
+  },
+  "property": {
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars",
+    "facts": "At a glance",
+    "address": "Address",
+    "rooms": "Rooms",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out"
+  },
+  "room": {
+    "facts": "The room",
+    "size": "Size",
+    "sizeValue": "{{size}} m²",
+    "beds": "Beds",
+    "view": "View",
+    "occupancy": "Guests",
+    "occupancyValue_one": "Up to {{count}} guest",
+    "occupancyValue_other": "Up to {{count}} guests",
+    "gallery": "Gallery"
+  },
+  "offerKind": {
+    "stay": "Stay",
+    "dining": "Dining",
+    "package": "Package",
+    "voucher": "Voucher",
+    "event": "Event",
+    "wedding": "Wedding",
+    "meeting": "Meeting",
+    "other": "Offer"
+  },
+  "offer": {
+    "valid": "Valid",
+    "period": {
+      "range": "{{from}} to {{to}}",
+      "from": "From {{from}}",
+      "until": "Until {{to}}"
+    },
+    "bookBy": "Book by",
+    "onSaleFrom": "On sale from",
+    "saleEnded": "Sale ended",
+    "ended": "This offer has ended.",
+    "upcoming": "This offer is not on sale yet.",
+    "availableAt": "Available at",
+    "servedAt": "Served at",
+    "terms": "Terms and conditions",
+    "editState": {
+      "ended": "Visitors no longer see this offer in lists: its sale or its validity is over.",
+      "upcoming": "Visitors will see this offer in lists from its first day on sale."
+    }
+  },
+  "outletKind": {
+    "restaurant": "Restaurant",
+    "cafe": "Cafe",
+    "bar": "Bar",
+    "lounge": "Lounge",
+    "spa": "Spa",
+    "other": "Outlet"
+  },
+  "outlet": {
+    "cuisine": "Cuisine",
+    "location": "Location",
+    "hours": "Opening hours",
+    "everyDay": "Every day",
+    "dayRange": "{{from}} to {{to}}",
+    "timeRange": "{{opens}} to {{closes}}",
+    "noServices": "No opening hours yet: add the outlet's services (breakfast, lunch...) in jContent, under this outlet."
+  },
+  "functionRoom": {
+    "area": "Area",
+    "areaValue": "{{area}} m²",
+    "dimensions": "Dimensions",
+    "location": "Location",
+    "capacity": "Capacity",
+    "upTo_one": "Up to {{count}} guest",
+    "upTo_other": "Up to {{count}} guests"
+  },
+  "layout": {
+    "theatre": "Theatre",
+    "classroom": "Classroom",
+    "banquet": "Banquet",
+    "cluster": "Cluster",
+    "reception": "Reception",
+    "boardroom": "Boardroom",
+    "hollowSquare": "Hollow square",
+    "uShape": "U-shape"
+  },
+  "chart": {
+    "room": "Room",
+    "caption": "Capacity of each room, in guests, for each seating layout",
+    "none": "Not offered"
+  },
+  "store": {
+    "floor": "Floor",
+    "lot": "Lot",
+    "hours": "Opening hours",
+    "location": "{{floor}}, lot {{lot}}"
+  },
+  "directory": {
+    "filters": "Find a store",
+    "category": "Sector",
+    "allCategories": "All sectors",
+    "floor": "Floor",
+    "allFloors": "All floors",
+    "name": "Name",
+    "count_one": "{{count}} store",
+    "count_other": "{{count}} stores",
+    "none": "No store matches these filters.",
+    "reset": "Clear filters"
+  },
+  "booking": {
+    "property": "Where",
+    "choose": "Choose a property",
+    "checkIn": "Arrival",
+    "checkOut": "Departure",
+    "guests": "Guests",
+    "submit": "Check availability",
+    "noProperty": "Choose where to stay.",
+    "dateOrder": "The departure must come after the arrival.",
+    "links": "Book directly",
+    "noLinks": "None of the chosen properties has a booking link (its call to action): the bar is hidden on the live site."
+  },
+  "list": {
+    "empty": "Nothing to show yet.",
+    "startMissing": "The start folder is set but cannot be found here (deleted, or not published yet): the list shows nothing on the live site.",
+    "propertyMissing": "The property chosen cannot be found here (deleted, or not published yet): the list shows nothing on the live site.",
+    "offerSummary": "Showing {{shown}} of the {{found}} offers found. Left out: {{ended}} ended, {{upcoming}} not on sale yet, {{filtered}} of another kind or property, {{untranslated}} not translated into this language.",
+    "roomSummary": "{{shown}} function rooms found ({{untranslated}} not translated into this language).",
+    "storeSummary": "{{shown}} stores found ({{untranslated}} not translated into this language). Their sectors are Jahia categories."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "editNote": {
+    "a11y": "Kebolehcapaian:"
+  },
+  "item": {
+    "noTitle": "Tiada tajuk dalam bahasa ini: item ini tidak disenaraikan dan tiada tajuk."
+  },
+  "image": {
+    "noTitle": "Imej ini tiada tajuk dalam pustaka media, jadi ia tiada teks alternatif."
+  },
+  "richText": {
+    "headingsRenumbered": "Tajuk dalam teks ini menggunakan tahap 1 atau melangkau satu tahap: ia dinomborkan semula supaya rangka halaman kekal lengkap. Mulakan bahagian utama teks dengan Tajuk 2 dan turun satu tahap pada satu masa.",
+    "imageWithoutAlt": "Satu imej dalam teks ini tiada teks alternatif: pembaca skrin mengabaikannya.",
+    "table": "Jadual",
+    "tableNumbered": "Jadual {{number}}",
+    "tableWithoutCaption": "Satu jadual dalam teks ini tiada kapsyen: berikan kapsyen supaya ia mudah ditemui dan difahami."
+  },
+  "cta": {
+    "noTarget": "Tiada sasaran pautan dalam bahasa ini",
+    "noLabel": "Label butang tiada",
+    "noLink": "Butang ini ada label tetapi tiada pautan: pilih halaman atau alamat web, atau kosongkan label."
+  },
+  "price": {
+    "from": "Dari",
+    "fromSpoken": "Dari {{price}}"
+  },
+  "amenities": "Kemudahan",
+  "contact": {
+    "phone": "Telefon",
+    "email": "E-mel"
+  },
+  "propertyKind": {
+    "hotel": "Hotel",
+    "resort": "Resort",
+    "residence": "Kediaman servis",
+    "golfResort": "Resort golf",
+    "mall": "Pusat beli-belah",
+    "venue": "Tempat acara",
+    "other": "Hartanah"
+  },
+  "property": {
+    "stars_one": "{{count}} bintang",
+    "stars_other": "{{count}} bintang",
+    "facts": "Sepintas lalu",
+    "address": "Alamat",
+    "rooms": "Bilik",
+    "checkIn": "Daftar masuk",
+    "checkOut": "Daftar keluar"
+  },
+  "room": {
+    "facts": "Bilik",
+    "size": "Saiz",
+    "sizeValue": "{{size}} m²",
+    "beds": "Katil",
+    "view": "Pemandangan",
+    "occupancy": "Tetamu",
+    "occupancyValue_one": "Sehingga {{count}} tetamu",
+    "occupancyValue_other": "Sehingga {{count}} tetamu",
+    "gallery": "Galeri"
+  },
+  "offerKind": {
+    "stay": "Penginapan",
+    "dining": "Santapan",
+    "package": "Pakej",
+    "voucher": "Baucar",
+    "event": "Acara",
+    "wedding": "Perkahwinan",
+    "meeting": "Mesyuarat",
+    "other": "Tawaran"
+  },
+  "offer": {
+    "valid": "Sah",
+    "period": {
+      "range": "{{from}} hingga {{to}}",
+      "from": "Mulai {{from}}",
+      "until": "Sehingga {{to}}"
+    },
+    "bookBy": "Tempah sebelum",
+    "onSaleFrom": "Dijual mulai",
+    "saleEnded": "Jualan tamat",
+    "ended": "Tawaran ini telah tamat.",
+    "upcoming": "Tawaran ini belum dijual.",
+    "availableAt": "Ditawarkan di",
+    "servedAt": "Dihidangkan di",
+    "terms": "Terma dan syarat",
+    "editState": {
+      "ended": "Pelawat tidak lagi melihat tawaran ini dalam senarai: jualan atau tempoh sahnya telah tamat.",
+      "upcoming": "Pelawat akan melihat tawaran ini dalam senarai mulai hari pertama jualan."
+    }
+  },
+  "outletKind": {
+    "restaurant": "Restoran",
+    "cafe": "Kafe",
+    "bar": "Bar",
+    "lounge": "Lounge",
+    "spa": "Spa",
+    "other": "Outlet"
+  },
+  "outlet": {
+    "cuisine": "Masakan",
+    "location": "Lokasi",
+    "hours": "Waktu operasi",
+    "everyDay": "Setiap hari",
+    "dayRange": "{{from}} hingga {{to}}",
+    "timeRange": "{{opens}} hingga {{closes}}",
+    "noServices": "Belum ada waktu operasi: tambah perkhidmatan outlet (sarapan, makan tengah hari...) dalam jContent, di bawah outlet ini."
+  },
+  "functionRoom": {
+    "area": "Keluasan",
+    "areaValue": "{{area}} m²",
+    "dimensions": "Dimensi",
+    "location": "Lokasi",
+    "capacity": "Kapasiti",
+    "upTo_one": "Sehingga {{count}} tetamu",
+    "upTo_other": "Sehingga {{count}} tetamu"
+  },
+  "layout": {
+    "theatre": "Teater",
+    "classroom": "Bilik darjah",
+    "banquet": "Bankuet",
+    "cluster": "Berkelompok",
+    "reception": "Resepsi",
+    "boardroom": "Bilik lembaga",
+    "hollowSquare": "Segi empat berongga",
+    "uShape": "Bentuk U"
+  },
+  "chart": {
+    "room": "Bilik",
+    "caption": "Kapasiti setiap bilik, dalam bilangan tetamu, bagi setiap susunan tempat duduk",
+    "none": "Tidak ditawarkan"
+  },
+  "store": {
+    "floor": "Tingkat",
+    "lot": "Lot",
+    "hours": "Waktu operasi",
+    "location": "{{floor}}, lot {{lot}}"
+  },
+  "directory": {
+    "filters": "Cari kedai",
+    "category": "Sektor",
+    "allCategories": "Semua sektor",
+    "floor": "Tingkat",
+    "allFloors": "Semua tingkat",
+    "name": "Nama",
+    "count_one": "{{count}} kedai",
+    "count_other": "{{count}} kedai",
+    "none": "Tiada kedai sepadan dengan penapis ini.",
+    "reset": "Kosongkan penapis"
+  },
+  "booking": {
+    "property": "Di mana",
+    "choose": "Pilih hartanah",
+    "checkIn": "Ketibaan",
+    "checkOut": "Berlepas",
+    "guests": "Tetamu",
+    "submit": "Semak kekosongan",
+    "noProperty": "Pilih tempat menginap.",
+    "dateOrder": "Tarikh berlepas mesti selepas tarikh ketibaan.",
+    "links": "Tempah terus",
+    "noLinks": "Tiada hartanah yang dipilih mempunyai pautan tempahan (seruan tindakannya): bar disembunyikan di laman langsung."
+  },
+  "list": {
+    "empty": "Belum ada apa-apa untuk dipaparkan.",
+    "startMissing": "Folder permulaan ditetapkan tetapi tidak ditemui di sini (dipadam, atau belum diterbitkan): senarai tidak memaparkan apa-apa di laman langsung.",
+    "propertyMissing": "Hartanah yang dipilih tidak ditemui di sini (dipadam, atau belum diterbitkan): senarai tidak memaparkan apa-apa di laman langsung.",
+    "offerSummary": "Memaparkan {{shown}} daripada {{found}} tawaran yang ditemui. Dikecualikan: {{ended}} tamat, {{upcoming}} belum dijual, {{filtered}} jenis atau hartanah lain, {{untranslated}} tidak diterjemah ke bahasa ini.",
+    "roomSummary": "{{shown}} bilik fungsi ditemui ({{untranslated}} tidak diterjemah ke bahasa ini).",
+    "storeSummary": "{{shown}} kedai ditemui ({{untranslated}} tidak diterjemah ke bahasa ini). Sektornya ialah kategori Jahia."
+  }
+}
