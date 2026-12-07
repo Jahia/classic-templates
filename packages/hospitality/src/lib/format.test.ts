@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  addressLines,
   countryName,
   dayRuns,
   formatDate,
@@ -143,5 +144,23 @@ describe("opening days", () => {
     expect(weekdayName("Mo", "en")).toBe("Monday");
     expect(weekdayName("Su", "fr")).toBe("dimanche");
     expect(weekdayName("x", "en")).toBe("x");
+  });
+});
+
+describe("addressLines", () => {
+  it("joins postal code and town, names the country and leaves out empty parts", () => {
+    expect(
+      addressLines(
+        {
+          streetAddress: "Jalan Tun Tan Cheng Lock",
+          postalCode: "50050",
+          locality: "Kuala Lumpur",
+          country: "MY",
+        },
+        "en",
+      ),
+    ).toEqual(["Jalan Tun Tan Cheng Lock", "50050 Kuala Lumpur", "Malaysia"]);
+    expect(addressLines({ locality: "Pekan" }, "en")).toEqual(["Pekan"]);
+    expect(addressLines({}, "en")).toEqual([]);
   });
 });

@@ -63,9 +63,15 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
                 folder,
                 'hotel',
                 'cths:property',
-                { 'jcr:title': same('Test City Hotel'), locality: same('Seri Bayu') },
+                {
+                    'jcr:title': same('Test City Hotel'),
+                    streetAddress: same('1 Jalan Contoh'),
+                    locality: same('Seri Bayu'),
+                },
                 [
                     { name: 'kind', value: 'hotel' },
+                    { name: 'latitude', type: 'DOUBLE', value: '3.1436' },
+                    { name: 'longitude', type: 'DOUBLE', value: '101.6977' },
                     { name: 'roomCount', type: 'LONG', value: '120' },
                     { name: 'starRating', type: 'LONG', value: '4' },
                     { name: 'country', value: 'MY' },
@@ -163,6 +169,28 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
                     { name: 'guestsParam', value: 'adults' },
                     { name: 'dateFormat', value: 'dmySlash' },
                 ],
+            )
+            addContent(
+                `${site}/home/stay/main`,
+                'getting-there',
+                'cths:locationMap',
+                {
+                    'jcr:title': { en: 'Getting there', fr: 'Accès' },
+                    directions: {
+                        en: 'Ten minutes from the central station.',
+                        fr: 'À dix minutes de la gare centrale.',
+                    },
+                },
+                [ref('property', hotel), { name: 'zoom', type: 'LONG', value: '17' }],
+            )
+            uuidAt(`${folder}/mall`).then((mall) =>
+                addContent(
+                    `${site}/home/stay/main`,
+                    'mall-map',
+                    'cths:locationMap',
+                    { 'jcr:title': same('The mall') },
+                    [ref('property', mall)],
+                ),
             )
             uuidAt(`${folder}/offers`).then((offers) =>
                 addContent(
@@ -295,7 +323,7 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
             expect(rows.toArray().map((th) => th.textContent)).to.deep.eq(['Ballroom', 'Boardroom']),
         )
         cy.get('[data-testid="cths-capacity-chart"] tbody tr').first().find('td').eq(3).should('have.text', '240')
-        // the scroller takes the keyboard focus: Safari does not focus a scroll box on its own
+        // The scroller takes the keyboard focus: Safari does not focus a scroll box on its own
         cy.get('[data-testid="cths-capacity-chart"] table').parent().should('have.attr', 'tabindex', '0')
         entity('ItemList').its('itemListElement').should('have.length', 2)
     })
@@ -340,6 +368,43 @@ describe('classic-hospitality - properties, offers, outlets, meetings, stores an
         cy.get('[data-cths-booking-form] button[type="submit"]').click()
         cy.location('pathname').should('match', /\/home\/booking\.html$/)
         cy.location('search').should('eq', '?checkin=10%2F02%2F2099&checkout=12%2F02%2F2099&adults=2')
+    })
+
+    it('shows where a property is and loads the map from OpenStreetMap only when asked', () => {
+        const tiles: string[] = []
+        cy.intercept('GET', 'https://tile.openstreetmap.org/**', (req) => {
+            tiles.push(req.url)
+            req.reply({ statusCode: 204 })
+        }).as('tiles')
+        cy.visit(`${site}/home/stay.html`)
+        cy.get('[data-testid="cths-location-map"]')
+            .first()
+            .within(() => {
+                cy.get('h2').should('have.text', 'Getting there')
+                cy.get('address').should('have.text', '1 Jalan Contoh, Seri Bayu, Malaysia')
+                cy.get(
+                    'a[href="https://www.openstreetmap.org/?mlat=3.1436&mlon=101.6977#map=17/3.1436/101.6977"]',
+                ).should('have.text', 'Open in OpenStreetMap')
+                cy.get('[data-cths-map-canvas]').should('not.be.visible')
+                cy.window().then((win) => expect((win as unknown as { L?: unknown }).L).to.equal(undefined))
+                cy.then(() => expect(tiles).to.have.length(0))
+                cy.contains('button', 'Show the map').click()
+                cy.get('.leaflet-container').should('be.visible').and('have.focus')
+                cy.get('.leaflet-marker-icon').should('have.attr', 'title', 'Test City Hotel')
+                cy.get('.leaflet-control-attribution a')
+                    .should('have.attr', 'href', 'https://www.openstreetmap.org/copyright')
+                    .and('have.text', '© OpenStreetMap contributors')
+                cy.get('[data-cths-map-show]').should('not.be.visible')
+            })
+        cy.wait('@tiles')
+            .its('request.url')
+            .should('match', /^https:\/\/tile\.openstreetmap\.org\/17\//)
+        cy.get('[data-testid="cths-location-map"]')
+            .eq(1)
+            .within(() => {
+                cy.contains('p', 'Test Mall')
+                cy.get('[data-cths-map]').should('not.exist')
+            })
     })
 
     it('speaks French on a French page', () => {

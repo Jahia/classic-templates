@@ -1,6 +1,6 @@
 import { buildNodeUrl, useServerContext } from "@jahia/javascript-modules-library";
 import { Cta } from "../../../lib/Cta.js";
-import { countryName, formatNumber, formatTime } from "../../../lib/format.js";
+import { addressLines, formatNumber, formatTime } from "../../../lib/format.js";
 import { Heading, useParamHeadingLevel } from "../../../lib/Heading.js";
 import { amenityNames } from "../../../lib/hospitality.js";
 import { useT } from "../../../lib/i18n.js";
@@ -39,10 +39,7 @@ const useProperty = (props: Props) => {
     props.starRating && props.starRating >= 1 && props.starRating <= 5
       ? t("property.stars", { count: props.starRating })
       : undefined;
-  const country = countryName(props.country, language);
-  const street = [props.streetAddress, [props.postalCode, props.locality].filter(Boolean).join(" ")]
-    .concat(props.addressRegion, country)
-    .filter(Boolean);
+  const street = addressLines(props, language);
   return { t, currentNode, renderContext, language, kind, stars, street };
 };
 

@@ -44,6 +44,7 @@ set (Site settings > Modules, or the provisioning API: `- enable: "classic-hospi
 | Store (`cths:store`)                    | A shop of a mall: logo, floor, lot, hours, telephone, website; its sector is a Jahia category                                                                 | A content folder. Cards in the store directory and content lists     |
 | Store directory (`cths:storeDirectory`) | Every store under a folder, A to Z, with sector, floor and name filters                                                                                       | A page area, a column, a tab, a free zone                            |
 | Booking bar (`cths:bookingBar`)         | Property, arrival, departure and guests, sent to the property's booking link with the parameter names and date format its engine reads                        | A page area, a column, a tab, a free zone                            |
+| Location map (`cths:locationMap`)       | A property's address, how to get there and a map pinning its position, loaded from OpenStreetMap when the visitor asks for it                                 | A page area, a column, a tab, a free zone                            |
 
 ### Offers
 
@@ -85,6 +86,22 @@ parameters the booking engine expects for the arrival, the departure and the num
 empty name means the field is not asked) and the date format it reads. Without JavaScript the bar is
 a list of "Book directly" links; with it, a form that checks the departure comes after the arrival
 and opens the booking link with the dates added.
+
+### Location map
+
+Pick the property; the block shows its name and address, the **Directions** written on the block
+and a link to its position on OpenStreetMap. The map pins the property's **Latitude** and
+**Longitude**: fill them on the property (from openstreetmap.org, right-click > Show address, or a
+geocoder), or visitors see the address only and Page Builder says what is missing. **Zoom** sets
+how close the map opens (16: the streets around).
+
+Nothing is requested from OpenStreetMap before the visitor presses **Show the map**: the page then
+loads Leaflet from the module (copied from npm at build time, never from a CDN) and the map tiles
+from `tile.openstreetmap.org`, with the required attribution. A site with a Content-Security-Policy
+allows that host in `img-src`, and its `Referrer-Policy` must not be `no-referrer` (the tile
+server refuses requests without a referrer). OpenStreetMap's tile server is for light use: for
+heavy traffic, change the tile address in `src/lib/osm.ts` to a provider you have an agreement
+with.
 
 ## Development
 

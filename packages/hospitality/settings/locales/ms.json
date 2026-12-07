@@ -159,6 +159,17 @@
     "links": "Tempah terus",
     "noLinks": "Tiada hartanah yang dipilih mempunyai pautan tempahan (seruan tindakannya): bar disembunyikan di laman langsung."
   },
+  "map": {
+    "show": "Tunjukkan peta",
+    "open": "Buka dalam OpenStreetMap",
+    "source": "Peta dimuatkan dari OpenStreetMap apabila anda memintanya.",
+    "label": "Peta {{name}}",
+    "attribution": "© penyumbang OpenStreetMap",
+    "error": "Peta tidak dapat dimuatkan. Buka kedudukan dalam OpenStreetMap sebagai gantinya.",
+    "noProperty": "Pilih hartanah yang ditunjukkan oleh blok ini: ia disembunyikan di laman langsung sehingga itu.",
+    "noPosition": "Hartanah ini tiada latitud dan longitud: pelawat hanya melihat alamatnya. Tambahkannya pada hartanah untuk menunjukkan peta.",
+    "onClick": "Pelawat mendapat peta apabila mereka menekan Tunjukkan peta: tiada apa dimuatkan dari OpenStreetMap sebelum itu."
+  },
   "list": {
     "empty": "Belum ada apa-apa untuk dipaparkan.",
     "startMissing": "Folder permulaan ditetapkan tetapi tidak ditemui di sini (dipadam, atau belum diterbitkan): senarai tidak memaparkan apa-apa di laman langsung.",

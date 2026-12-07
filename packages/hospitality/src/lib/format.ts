@@ -128,6 +128,24 @@ export const countryName = (code: string | undefined, language: string): string 
   }
 };
 
+/** The lines of a postal address, empty parts left out: street, postal code and town, region, country. */
+export const addressLines = (
+  address: {
+    streetAddress?: string;
+    postalCode?: string;
+    locality?: string;
+    addressRegion?: string;
+    country?: string;
+  },
+  language: string,
+): string[] =>
+  [
+    address.streetAddress,
+    [address.postalCode, address.locality].filter(Boolean).join(" "),
+    address.addressRegion,
+    countryName(address.country, language),
+  ].filter((line): line is string => Boolean(line));
+
 /** A number for visitors in the page's language ("1,250", "1 250"). */
 export const formatNumber = (value: number | undefined, language: string): string | undefined => {
   if (value === undefined || !Number.isFinite(value)) return undefined;

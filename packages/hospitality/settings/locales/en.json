@@ -159,6 +159,17 @@
     "links": "Book directly",
     "noLinks": "None of the chosen properties has a booking link (its call to action): the bar is hidden on the live site."
   },
+  "map": {
+    "show": "Show the map",
+    "open": "Open in OpenStreetMap",
+    "source": "The map is loaded from OpenStreetMap when you ask for it.",
+    "label": "Map of {{name}}",
+    "attribution": "© OpenStreetMap contributors",
+    "error": "The map could not be loaded. Open the position in OpenStreetMap instead.",
+    "noProperty": "Pick the property this block shows: it is hidden on the live site until then.",
+    "noPosition": "This property has no latitude and longitude: visitors see its address only. Add them on the property to show the map.",
+    "onClick": "Visitors get the map when they press Show the map: nothing is loaded from OpenStreetMap before."
+  },
   "list": {
     "empty": "Nothing to show yet.",
     "startMissing": "The start folder is set but cannot be found here (deleted, or not published yet): the list shows nothing on the live site.",

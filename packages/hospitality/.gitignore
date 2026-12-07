@@ -21,3 +21,6 @@ node_modules
 
 # Maven
 target
+
+# Leaflet, copied from node_modules by scripts/copy-leaflet.mjs at build time
+static/vendor

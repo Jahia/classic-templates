@@ -12,7 +12,7 @@ The script:
   - adds a content folder "hospitality" with: amenities, a hotel and a mall (properties), two room
     types, a restaurant with three services, four offers (one on sale for later use, one on sale
     now, one ended, one not on sale yet), three function rooms and five stores;
-  - adds the pages "Stay" (booking bar, offer list, room types and outlets as content lists),
+  - adds the pages "Stay" (booking bar, location map, offer list, room types and outlets as content lists),
     "Meetings" (capacity chart) and "Mall" (store directory);
   - publishes the site, its files and its categories in both languages.
 Nodes that already exist are left alone, so the script can be run again. Link targets are set in
@@ -383,6 +383,11 @@ def seed_pages(home, hotel, mall, rooms, outlets, offers, meetings, stores):
                 + [refs("properties", [hotel]), {"name": "checkInParam", "value": "checkin"},
                    {"name": "checkOutParam", "value": "checkout"}, {"name": "guestsParam", "value": "adults"},
                    {"name": "dateFormat", "value": "dmySlash"}, {"name": "ctplSurface", "value": "sunken"}])
+    add_content(area, "getting-there", "cths:locationMap",
+                i18n("jcr:title", {"en": "Getting there", "fr": "Accès"})
+                + i18n("directions", {"en": "Ten minutes from the central station.\nTaxis wait at the main entrance.",
+                                      "fr": "À dix minutes de la gare centrale.\nDes taxis attendent à l'entrée."})
+                + [ref("property", hotel), long("zoom", 16)])
     add_content(area, "offers", "cths:offerList",
                 i18n("jcr:title", {"en": "Offers of the moment", "fr": "Offres du moment"})
                 + [ref("startNode", offers), {"name": "sort", "value": "saleEndsAsc"}])

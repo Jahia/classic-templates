@@ -11,7 +11,7 @@
     "static"
   ],
   "scripts": {
-    "build": "tsc --noEmit && vite build && run package",
+    "build": "node scripts/copy-leaflet.mjs && tsc --noEmit && vite build && run package",
     "check:tokens": "node scripts/check-tokens.mjs",
     "clean": "rm -rf dist/",
     "deploy": "jahia-deploy",
@@ -39,6 +39,7 @@
     "eslint-plugin-unicorn": "^77.0.0",
     "globals": "^16.0.0",
     "i18next": "^26.4.2",
+    "leaflet": "1.9.4",
     "prettier": "^3.5.3",
     "react": "^19.1.0",
     "react-i18next": "^17.0.14",

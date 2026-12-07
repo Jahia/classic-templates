@@ -31,6 +31,7 @@ has with it: read [`travel.md`](travel.md) and [`architecture.md`](architecture.
 | `cths:capacityChart`  | same as the offer list, without `cthsmix:listSize`                                                                                                                                                                 | default                                 |
 | `cths:storeDirectory` | same as the capacity chart, without `ctplmix:cta`                                                                                                                                                                  | default                                 |
 | `cths:bookingBar`     | `mix:title`, `cthsmix:pageComponent`, `ctplmix:sectionStyle`                                                                                                                                                       | default                                 |
+| `cths:locationMap`    | `mix:title`, `cthsmix:pageComponent`, `ctplmix:sectionStyle`                                                                                                                                                       | default                                 |
 
 Mixins: `cthsmix:component` (> `ctplmix:component`), `cthsmix:pageComponent` (> `cthsmix:component`,
 `ctplmix:pageComponent`), `cthsmix:price` (price, currency, priceNote), `cthsmix:contact`
@@ -53,6 +54,12 @@ Mixins: `cthsmix:component` (> `ctplmix:component`), `cthsmix:pageComponent` (> 
   and the MeetingRoom's `maximumAttendeeCapacity` all read it. A new layout is a CND field, its
   `types.ts` entry, a `LAYOUTS` entry, EN and FR labels with a tooltip and a `layout.<name>` key in
   every locale file.
+- **A map loads nothing before the visitor asks.** `cths:locationMap` reads the property's address,
+  latitude and longitude (never its own copy) and renders them with a link to openstreetmap.org;
+  `static/js/location-map.js` loads Leaflet from `static/vendor/leaflet` (copied from npm by
+  `scripts/copy-leaflet.mjs` during `yarn build`, pinned in package.json, not committed) and the
+  tiles only when "Show the map" is pressed. The provider's addresses are in `src/lib/osm.ts`, one
+  place. No geocoding at render time: coordinates are fields, filled by the editor or a seeder.
 - **Browser scripts, not islands.** The store directory and the booking bar are server-rendered
   and enhanced by `static/js/store-directory.js` and `static/js/booking-bar.js` (the travel tools
   pattern): the directory stays readable without JavaScript, the booking bar falls back to links.

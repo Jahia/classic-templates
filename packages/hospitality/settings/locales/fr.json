@@ -159,6 +159,17 @@
     "links": "Réserver directement",
     "noLinks": "Aucun des établissements choisis n'a de lien de réservation (son appel à l'action) : la barre est masquée sur le site en ligne."
   },
+  "map": {
+    "show": "Afficher la carte",
+    "open": "Ouvrir dans OpenStreetMap",
+    "source": "La carte est chargée depuis OpenStreetMap quand vous la demandez.",
+    "label": "Carte : {{name}}",
+    "attribution": "© les contributeurs d’OpenStreetMap",
+    "error": "La carte n’a pas pu être chargée. Ouvrez plutôt la position dans OpenStreetMap.",
+    "noProperty": "Choisissez l’établissement que ce bloc montre : il est masqué sur le site en ligne d’ici là.",
+    "noPosition": "Cet établissement n’a ni latitude ni longitude : les visiteurs voient son adresse seule. Ajoutez-les sur l’établissement pour afficher la carte.",
+    "onClick": "Les visiteurs obtiennent la carte en appuyant sur Afficher la carte : rien n’est chargé depuis OpenStreetMap avant."
+  },
   "list": {
     "empty": "Rien à afficher pour l'instant.",
     "startMissing": "Le dossier de départ est défini mais introuvable ici (supprimé, ou pas encore publié) : la liste n'affiche rien sur le site en ligne.",
