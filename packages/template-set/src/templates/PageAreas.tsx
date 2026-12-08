@@ -18,7 +18,9 @@ export const AreaList = ({ areas, body }: { areas: AreaName[]; body?: string }) 
   return (
     <>
       {areas.includes("hero") && <Area name="hero" nodeType="ctpl:heroArea" />}
-      {areas.includes("main") && <Area name="main" nodeType="ctpl:pageArea" />}
+      {areas.includes("main") && (
+        <Area name="main" nodeType="ctpl:pageArea" allowedNodeTypes={["ctplmix:pageComponent"]} />
+      )}
     </>
   );
 };

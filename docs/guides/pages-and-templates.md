@@ -32,6 +32,8 @@ area.
 
 Components of other modules (a form, a FAQ, a gallery) do not go directly in a page area. Put them
 in a **Free zone** section. See [Add-ons](add-ons.md).
+A menu built in jContent > Menus (Menu Manager) goes in the site header or the
+[footer columns](../components/site-footer.md), not in the main area.
 
 The full list of components is in the [component index](../components/index.md).
 
