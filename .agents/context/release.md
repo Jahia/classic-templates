@@ -68,9 +68,23 @@ instance (Hyper Avitron) and imports the demo sites.
   SNAPSHOT of the template set is left too: install the release over it from Administration >
   Modules (or the module API) after the kit test when the Store screenshots need the release.
 
-**Jahia Store submission pack** (`0.Modules/store-submissions/classic-templates`): what is pasted
-into the Store form and uploaded. The generic rules are in the AIStartupKit harness ("Jahia Store
-submission pack"); for this module:
+**Jahia Store submission packs**: one per module listed on the Store, each in
+`0.Modules/store-submissions/<module>/`, all brought to the release in the same session:
+
+| Pack | Package | Screenshots taken on |
+|---|---|---|
+| `classic-templates` | `classic-templates-X.Y.Z.tgz` | `docs/images/` |
+| `classic-travel` | `classic-travel-X.Y.Z.tgz` | the Skylantern pre-packaged site |
+| `classic-media` | `classic-media-X.Y.Z.tgz` | the Orvane sites, or a scratch site from `scripts/seed-media-test-site.py` |
+| `classic-commerce` | `classic-commerce-X.Y.Z.tgz` | a site with shopify-edp and a test shop |
+
+A package released for the first time gets its pack in that release (classic-travel, classic-media
+and classic-commerce were missed until 0.13.0). The five pre-packaged sites are not on the Store:
+the add-on listings point to them. Each pack is checked like the template set's below: the release
+asset, the change log, the screenshot rows matching the files, no em or en dash.
+
+What is pasted into the Store form and uploaded follows the AIStartupKit harness ("Jahia Store
+submission pack"); for the template set:
 
 - `classic-templates-X.Y.Z.tgz`: the release asset itself, the previous version's file removed.
 - `screenshots/NN-<subject>.png`, 1280 px wide, numbered in upload order. A release that adds a theme
