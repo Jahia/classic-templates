@@ -551,6 +551,8 @@ current page>`; no redirect on the sign-in page itself unless `accountLanding` i
   locator, contact form), axe + Lighthouse clean in light and dark, EN and FR:
   - **Formidable** (`formidable-elements`): fields, labels, help, messages styled by the template
     set as its docs intend (visible labels, `border-strong` 3:1 borders, the site focus ring);
+    a checkbox field with one option (a consent box) has no `.fmdb-group-item`, so its group
+    becomes a two-column grid (box, label) and the help and validation message span both columns;
     forms placed with a Form reference in a free zone.
   - **jsfaq**: its `--jsfaq-*` variables (surfaces and control borders included) mapped; its own
     focus tint replaced by the site ring (RGAA 10.7); only its width cap is overridden by class name.
