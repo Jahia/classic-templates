@@ -50,8 +50,9 @@ light and dark, from its settings, with no code change.
   site's theme.
 - **Bilingual out of the box.** Every editor label, tooltip and visitor-facing string is
   available in English and French, and the visitor-facing strings (the labels built into the
-  views) also in European Portuguese (`pt`). Editor labels and tooltips are English and French
-  only: editors work in those two languages, so there is no `_pt.properties` resource bundle.
+  views) also in European Portuguese (`pt`), Japanese (`ja`), Chinese (`zh`), Arabic (`ar`) and
+  Malay (`ms`). Editor labels and tooltips are English and French only: editors work in those two
+  languages, so there is no resource bundle for the other languages.
   While a page is not translated yet, menus, links, cards, the
   site map and the breadcrumb show its title in the site's default language.
 
@@ -216,7 +217,7 @@ src/
 settings/
   definitions.cnd                 namespaces (ctpl, ctplmix), base and shared mixins
   import.xml                      pages and folders seeded when a site is created
-  locales/                        visitor-facing strings (en, fr, pt, ja, zh; zh.json also holds Traditional Chinese under zh-Hant)
+  locales/                        visitor-facing strings (en, fr, pt, ja, zh, ar, ms; zh.json also holds Traditional Chinese under zh-Hant)
   resources/                      editor labels and tooltips (.properties, EN and FR)
   content-editor-forms/           Content Editor form overrides
   content-types-icons/            one icon per content type

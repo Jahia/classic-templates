@@ -59,4 +59,22 @@ describe('Chrome - a menu of another module in the footer columns', () => {
                 expect($columns.eq(1).attr('data-testid')).to.eq('ctpl-footer-menu')
             })
     })
+
+    // jmix:navMenuComponent has no label in Jahia's default module: offered in an area, Page Builder
+    // showed a "New navMenuComponent" button. Menus go in the header and the footer columns.
+    it('offers no navigation component in the page main area or the footer area in Page Builder', () => {
+        const offered = (page: string, area: string) =>
+            cy
+                .request(`/cms/editframe/default/en${page}.html`)
+                .then(({ body }) =>
+                    new DOMParser()
+                        .parseFromString(body, 'text/html')
+                        .querySelector(`[jahiatype="module"][path="${area}"]`)
+                        ?.getAttribute('nodetypes'),
+                )
+        cy.login()
+        offered(`${chrome.home}/about`, `${chrome.home}/about/main`).should('eq', 'ctplmix:pageComponent')
+        offered(chrome.home, `${chrome.home}/siteFooter`).should('eq', 'ctplmix:footerComponent')
+        cy.logout()
+    })
 })

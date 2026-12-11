@@ -1,0 +1,61 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// Namespaces, base mixins and the mixins shared by several types. Each content type lives next to
+// its views in src/components/<Category>/<Name>/definition.cnd, with exactly this header: the
+// engine merges every CND of the module at install time, and a prefix bound to two URIs fails the
+// install. The ctplmix mixins come from classic-templates (a declared module dependency).
+
+// ---- Component tiers ----------------------------------------------------------------------------
+
+// Groups every classic-hospitality type in the content type selector, with the classic-templates ones.
+[cthsmix:component] > ctplmix:component mixin
+
+// A page section: accepted in the main area of classic-templates pages and in their columns and
+// free zones (ctplmix:pageComponent).
+[cthsmix:pageComponent] > cthsmix:component, ctplmix:pageComponent mixin
+
+// ---- Shared property groups ---------------------------------------------------------------------
+
+// A "from" price as contributed content: the amount, its currency (ISO 4217 code) and a short note
+// on what the price covers ("per room per night, breakfast included"). Views write it as
+// "From MYR 280" for the eye and spell the currency out for screen readers.
+[cthsmix:price] mixin
+ - price (double) < '[0,)'
+ - currency (string, choicelist[resourceBundle]) = 'USD' autocreated < 'USD', 'EUR', 'GBP', 'MYR', 'SGD', 'IDR', 'THB', 'PHP', 'VND', 'HKD', 'CNY', 'JPY', 'KRW', 'INR', 'AUD', 'NZD', 'AED', 'SAR', 'CHF', 'CAD'
+ - priceNote (string) i18n
+
+// How to reach a place: phone and e-mail as shown to visitors. The e-mail is checked as an address
+// (no space, one @), since views write it into a mailto: link.
+[cthsmix:contact] mixin
+ - telephone (string)
+ - email (string) < '[^ @]+@[^ @]+[.][^ @]+'
+
+// Amenities picked from the shared list (cths:amenity items kept in a content folder): each is
+// written and translated once, then picked on every room, property or mall that offers it.
+[cthsmix:amenities] mixin
+ - amenities (weakreference, picker[type='editorial']) multiple < 'cths:amenity'
+
+// The property a room, an outlet, a function room or a store belongs to. Lists filter on it, and
+// the item's JSON-LD names it as the place that contains it.
+[cthsmix:ofProperty] mixin
+ - property (weakreference, picker[type='editorial']) < 'cths:property'
+
+// Where an automatic list looks: its start node (empty = the whole site; no picker restriction, so
+// a folder or a page can be picked), the property to keep (empty = every property), and the text
+// shown when nothing matches (empty = the section is hidden on the live site).
+[cthsmix:listScope] mixin
+ // cnd-check-ignore(weakrefNoConstraint): any folder, page or content node can root the search
+ - startNode (weakreference)
+ - property (weakreference, picker[type='editorial']) < 'cths:property'
+ - noResultText (string) i18n
+
+// How many items a card list shows.
+[cthsmix:listSize] mixin
+ - maxItems (long) = 6 autocreated < '[1,50]'

@@ -6,7 +6,7 @@ Types: `ctpl:columns` (Columns), `ctpl:column` (Column)
 
 ## What it is
 
-A row of 2 to 4 columns with an optional title. Each column holds its own page sections: text, image and text, cards, key figures and so on. Use it to put sections side by side.
+A row of 2 to 4 columns with an optional title. Each column holds its own content: text, image and text, cards, key figures and so on. Use it to put sections side by side.
 
 ## Where you can add it
 

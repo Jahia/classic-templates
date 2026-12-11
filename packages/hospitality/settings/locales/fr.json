@@ -1,0 +1,181 @@
+{
+  "editNote": {
+    "a11y": "Accessibilité :"
+  },
+  "item": {
+    "noTitle": "Pas de titre dans cette langue : cet élément est exclu des listes et n'a pas de titre."
+  },
+  "image": {
+    "noTitle": "Cette image n'a pas de titre dans la médiathèque : elle n'a donc pas d'alternative textuelle."
+  },
+  "richText": {
+    "headingsRenumbered": "Les titres de ce texte utilisent le niveau 1 ou sautent un niveau : ils sont affichés renumérotés pour que le plan de la page reste complet. Commencez les parties principales du texte au Titre 2 et descendez d'un niveau à la fois.",
+    "imageWithoutAlt": "Une image de ce texte n'a pas d'alternative textuelle : les lecteurs d'écran l'ignorent.",
+    "table": "Tableau",
+    "tableNumbered": "Tableau {{number}}",
+    "tableWithoutCaption": "Un tableau de ce texte n'a pas de légende : donnez-lui en une pour qu'il soit trouvé et compris."
+  },
+  "cta": {
+    "noTarget": "Pas de cible de lien dans cette langue",
+    "noLabel": "Libellé du bouton manquant",
+    "noLink": "Ce bouton a un libellé mais pas de lien : choisissez une page ou une adresse web, ou effacez le libellé."
+  },
+  "price": {
+    "from": "À partir de",
+    "fromSpoken": "À partir de {{price}}"
+  },
+  "amenities": "Équipements",
+  "contact": {
+    "phone": "Téléphone",
+    "email": "E-mail"
+  },
+  "propertyKind": {
+    "hotel": "Hôtel",
+    "resort": "Complexe hôtelier",
+    "residence": "Résidence hôtelière",
+    "golfResort": "Golf hôtel",
+    "mall": "Centre commercial",
+    "venue": "Lieu d'événements",
+    "other": "Établissement"
+  },
+  "property": {
+    "stars_one": "{{count}} étoile",
+    "stars_other": "{{count}} étoiles",
+    "facts": "En bref",
+    "address": "Adresse",
+    "rooms": "Chambres",
+    "checkIn": "Arrivée",
+    "checkOut": "Départ"
+  },
+  "room": {
+    "facts": "La chambre",
+    "size": "Surface",
+    "sizeValue": "{{size}} m²",
+    "beds": "Lits",
+    "view": "Vue",
+    "occupancy": "Personnes",
+    "occupancyValue_one": "Jusqu'à {{count}} personne",
+    "occupancyValue_other": "Jusqu'à {{count}} personnes",
+    "gallery": "Galerie"
+  },
+  "offerKind": {
+    "stay": "Séjour",
+    "dining": "Restauration",
+    "package": "Forfait",
+    "voucher": "Bon d'achat",
+    "event": "Événement",
+    "wedding": "Mariage",
+    "meeting": "Réunion",
+    "other": "Offre"
+  },
+  "offer": {
+    "valid": "Valable",
+    "period": {
+      "range": "du {{from}} au {{to}}",
+      "from": "À partir du {{from}}",
+      "until": "Jusqu'au {{to}}"
+    },
+    "bookBy": "Réservez avant le",
+    "onSaleFrom": "En vente à partir du",
+    "saleEnded": "Vente terminée",
+    "ended": "Cette offre est terminée.",
+    "upcoming": "Cette offre n'est pas encore en vente.",
+    "availableAt": "Proposée à",
+    "servedAt": "Servie à",
+    "terms": "Conditions",
+    "editState": {
+      "ended": "Les visiteurs ne voient plus cette offre dans les listes : sa vente ou sa validité est terminée.",
+      "upcoming": "Les visiteurs verront cette offre dans les listes à partir de son premier jour de vente."
+    }
+  },
+  "outletKind": {
+    "restaurant": "Restaurant",
+    "cafe": "Café",
+    "bar": "Bar",
+    "lounge": "Salon",
+    "spa": "Spa",
+    "other": "Point de vente"
+  },
+  "outlet": {
+    "cuisine": "Cuisine",
+    "location": "Emplacement",
+    "hours": "Horaires",
+    "everyDay": "Tous les jours",
+    "dayRange": "du {{from}} au {{to}}",
+    "timeRange": "{{opens}} à {{closes}}",
+    "noServices": "Pas encore d'horaires : ajoutez les services du point de vente (petit-déjeuner, déjeuner...) dans jContent, sous ce point de vente."
+  },
+  "functionRoom": {
+    "area": "Surface",
+    "areaValue": "{{area}} m²",
+    "dimensions": "Dimensions",
+    "location": "Emplacement",
+    "capacity": "Capacité",
+    "upTo_one": "Jusqu'à {{count}} personne",
+    "upTo_other": "Jusqu'à {{count}} personnes"
+  },
+  "layout": {
+    "theatre": "Théâtre",
+    "classroom": "Salle de classe",
+    "banquet": "Banquet",
+    "cluster": "En îlots",
+    "reception": "Cocktail",
+    "boardroom": "Conseil",
+    "hollowSquare": "Carré creux",
+    "uShape": "En U"
+  },
+  "chart": {
+    "room": "Salle",
+    "caption": "Capacité de chaque salle, en personnes, pour chaque disposition",
+    "none": "Non proposée"
+  },
+  "store": {
+    "floor": "Étage",
+    "lot": "Lot",
+    "hours": "Horaires",
+    "location": "{{floor}}, lot {{lot}}"
+  },
+  "directory": {
+    "filters": "Trouver une boutique",
+    "category": "Secteur",
+    "allCategories": "Tous les secteurs",
+    "floor": "Étage",
+    "allFloors": "Tous les étages",
+    "name": "Nom",
+    "count_one": "{{count}} boutique",
+    "count_other": "{{count}} boutiques",
+    "none": "Aucune boutique ne correspond à ces filtres.",
+    "reset": "Effacer les filtres"
+  },
+  "booking": {
+    "property": "Où",
+    "choose": "Choisissez un établissement",
+    "checkIn": "Arrivée",
+    "checkOut": "Départ",
+    "guests": "Personnes",
+    "submit": "Voir les disponibilités",
+    "noProperty": "Choisissez où séjourner.",
+    "dateOrder": "Le départ doit suivre l'arrivée.",
+    "links": "Réserver directement",
+    "noLinks": "Aucun des établissements choisis n'a de lien de réservation (son appel à l'action) : la barre est masquée sur le site en ligne."
+  },
+  "map": {
+    "show": "Afficher la carte",
+    "open": "Ouvrir dans OpenStreetMap",
+    "source": "La carte est chargée depuis OpenStreetMap quand vous la demandez.",
+    "label": "Carte : {{name}}",
+    "attribution": "© les contributeurs d’OpenStreetMap",
+    "error": "La carte n’a pas pu être chargée. Ouvrez plutôt la position dans OpenStreetMap.",
+    "noProperty": "Choisissez l’établissement que ce bloc montre : il est masqué sur le site en ligne d’ici là.",
+    "noPosition": "Cet établissement n’a ni latitude ni longitude : les visiteurs voient son adresse seule. Ajoutez-les sur l’établissement pour afficher la carte.",
+    "onClick": "Les visiteurs obtiennent la carte en appuyant sur Afficher la carte : rien n’est chargé depuis OpenStreetMap avant."
+  },
+  "list": {
+    "empty": "Rien à afficher pour l'instant.",
+    "startMissing": "Le dossier de départ est défini mais introuvable ici (supprimé, ou pas encore publié) : la liste n'affiche rien sur le site en ligne.",
+    "propertyMissing": "L'établissement choisi est introuvable ici (supprimé, ou pas encore publié) : la liste n'affiche rien sur le site en ligne.",
+    "offerSummary": "{{shown}} des {{found}} offres trouvées sont affichées. Exclues : {{ended}} terminées, {{upcoming}} pas encore en vente, {{filtered}} d'un autre type ou établissement, {{untranslated}} non traduites dans cette langue.",
+    "roomSummary": "{{shown}} salles de réception trouvées ({{untranslated}} non traduites dans cette langue).",
+    "storeSummary": "{{shown}} boutiques trouvées ({{untranslated}} non traduites dans cette langue). Leurs secteurs sont des catégories Jahia."
+  }
+}

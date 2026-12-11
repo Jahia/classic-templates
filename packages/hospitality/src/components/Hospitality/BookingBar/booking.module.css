@@ -1,0 +1,74 @@
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ctpl-space-4);
+  align-items: end;
+  margin-block-end: var(--ctpl-space-6);
+  padding: var(--ctpl-space-4);
+  border: var(--ctpl-border-width) solid var(--ctpl-color-border);
+  border-radius: var(--ctpl-radius-md);
+  background: var(--ctpl-color-surface-sunken);
+}
+.form[hidden] {
+  display: none;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ctpl-space-1);
+  margin: 0;
+}
+.field label {
+  font-weight: var(--ctpl-font-weight-medium);
+  font-size: var(--ctpl-text-sm);
+}
+.field select,
+.field input {
+  min-height: 2.75rem;
+  padding: var(--ctpl-space-2) var(--ctpl-space-3);
+  border: var(--ctpl-border-width) solid var(--ctpl-color-border);
+  border-radius: var(--ctpl-radius-sm);
+  background: var(--ctpl-color-surface-raised);
+  color: var(--ctpl-color-text);
+  font: inherit;
+}
+.submit {
+  min-height: 2.75rem;
+  padding: var(--ctpl-space-2) var(--ctpl-space-5);
+  border: var(--ctpl-border-width) solid var(--ctpl-color-action);
+  border-radius: var(--ctpl-radius-sm);
+  background: var(--ctpl-color-action);
+  color: var(--ctpl-color-text-on-action);
+  font: inherit;
+  font-weight: var(--ctpl-font-weight-bold);
+  cursor: pointer;
+}
+.submit:focus-visible,
+.field :focus-visible {
+  outline: var(--ctpl-focus-ring);
+  outline-offset: var(--ctpl-focus-offset);
+}
+.error {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--ctpl-color-danger);
+  font-weight: var(--ctpl-font-weight-medium);
+}
+.error:empty {
+  display: none;
+}
+.linksTitle {
+  margin: 0 0 var(--ctpl-space-3);
+  font-size: var(--ctpl-text-lg);
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ctpl-space-3) var(--ctpl-space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+[data-cths-booking-links][hidden] {
+  display: none;
+}

@@ -8,7 +8,7 @@ import {
 import { usePageLabels } from "../../../lib/pageLabels.js";
 import classes from "./language-switcher.module.css";
 import { languageNames } from "../../../lib/languageName.js";
-import { languageTag } from "../../../lib/locale.js";
+import { languageTag, shownLanguages } from "../../../lib/locale.js";
 import { pageSite } from "../../../lib/site.js";
 
 /** A globe, drawn in the text colour (currentColor), so every theme and scheme colours it. */
@@ -47,7 +47,8 @@ const Chevron = () => (
 
 /**
  * A drop-down list of the page being viewed in the site's languages, only those the page is
- * translated into. Renders nothing on a one-language site.
+ * translated into; a page translated into none (shared fields only, or an External Data Provider
+ * node such as a Shopify product) lists every language. Renders nothing on a one-language site.
  *
  * A native disclosure (`details` / `summary`): the button shows the current language's name and
  * opens without JavaScript; the list holds a link per language, the current one marked with
@@ -92,8 +93,8 @@ jahiaComponent(
     const locales = renderContext.isLiveMode()
       ? site.getActiveLiveLanguagesAsLocales()
       : site.getLanguagesAsLocales();
-    const offered = locales.filter(
-      (locale) => !invalid.has(locale.toString()) && mainNode.hasI18N(locale),
+    const offered = shownLanguages(locales, (locale) => mainNode.hasI18N(locale)).filter(
+      (locale) => !invalid.has(locale.toString()),
     );
     const names = languageNames(
       offered.map((locale) => ({

@@ -55,7 +55,9 @@ A Formidable form is created once and then placed on pages with a **form referen
 ![A Formidable contact form in a free zone](../images/free-zone-form.png)
 
 The template set styles Formidable forms as Formidable intends: visible labels, field borders with
-enough contrast, the site's focus ring, and buttons in the theme's colours.
+enough contrast, the site's focus ring, and buttons in the theme's colours. Each checkbox and radio
+button sits beside its text, a single consent box included, with its validation message on the
+line below.
 
 ## What the theme bridge does, and its limits
 

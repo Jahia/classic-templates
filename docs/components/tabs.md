@@ -6,7 +6,7 @@ Types: `ctpl:tabs` (Tabs), `ctpl:tab` (Tab)
 
 ## What it is
 
-A section of tabs. Each tab has a label and holds its own page sections: a text, an accordion, a card grid, columns, anything you can add to a page. Visitors see one tab at a time and switch with the tab labels.
+A section of tabs. Each tab has a label and holds its own content: a text, an accordion, a card grid, columns, anything you can add to a page. Visitors see one tab at a time and switch with the tab labels.
 
 Use tabs for content that visitors read one part at a time and that shares one subject: the stages of a process, the versions of an offer, the same information for different audiences.
 
