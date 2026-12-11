@@ -1,5 +1,37 @@
 # classic-templates Changelog
 
+## 0.14.0
+
+### New Features
+
+* A new module, **classic-hospitality**, for hotel, resort and mall sites: properties, room types, offers with a sale period and a period of use (listed only while on sale), restaurants and spas with their opening hours, function rooms with a capacity chart, a store directory with sector, floor and name filters, a booking bar that sends the dates to each property's booking engine, and a location map that pins a property on OpenStreetMap once the visitor asks for the map. Every fact is a field, and each page carries the matching schema.org entity (Hotel, HotelRoom, Offer, Restaurant, MeetingRoom, Store). Visitor texts in English, French and Malay.
+
+* **One rendering, one view.** The card grid's renderings and the two-rows header are views of their own, chosen in Content Editor > **Layout** > **Select a view** (**Rendu** > **Sélectionnez une vue**), instead of a field one view switched on: the card grid has **Icon tiles** and **Logo strip** beside its default cards, the site header has **Two rows** beside its default one row (choose **Clear** to go back to it). The **Display** and **Header layout** fields are hidden and kept (removing a released field is refused): pages render as before, live included, until each site runs the content migration. The change installs over a site that already has content. The header's sign-in entry (its `account` view, a part of the header) is not offered in **Select a view**.
+
+  **Content migration:** `scripts/migrate-views.groovy` moves each card grid's display and each header's layout to the view (`j:view`) and sets the old field back to its default. It writes the default workspace only and publishes nothing; until a page is published again its live version keeps the old field, which the default views still read. Run it on every instance with content (dry run first, then for real, then again to see nothing left), through the provisioning API: the header of the script gives the command. The pre-packaged sites already carry the views.
+
+* A new pre-packaged site, Kestrel Bay Wealth (`kestrel-bay-prepackaged-website`): a fictional Hong Kong wealth manager in English, Traditional Chinese and Simplified Chinese, built with the template set alone, with home page blocks that differ by language, three site groups with rights by section (editors of one section, a reviewer who approves publications) and an article left unpublished for an authoring demonstration. `scripts/export-prepackaged.py --site kestrel-bay` writes it: users are left out and a section personalised with jExperience is packaged as its default version.
+
+* Bahasa Malaysia: the template set ships its visitor labels in Malay (`ms.json`), so a Malay page no longer shows the breadcrumb, language switcher, main navigation, social links, search, carousel, sign-in and members-only texts in English. Page Builder notes are in Malay too; the jContent field and tab names they mention (Description, Visibility, Listing page) stay in English, the language of Jahia's editing interface.
+
+* Traditional Chinese pages (`zh_HK`, `zh_TW`, `zh_MO`) show the template set's built-in labels (skip link, menu, search, sign-in, reading time, breadcrumb, edit-mode notes...) in Traditional characters: "閱讀時間 1 分鐘" where they read "阅读时间 1 分钟". Jahia's JavaScript engine reads one label file per language and ignores the region, so those pages got the Simplified labels of `zh.json`; the file now also holds a Traditional set (under `zh-Hant`) that the views pick from the page's locale. `zh_CN` and `zh` pages are unchanged.
+
+  The language switcher is a drop-down: a button with a globe and the current language opens the list of the page's languages, each under its own name (English, Français, 繁體中文, 简体中文) instead of its code (EN, ZH-HK, ZH-CN), which did not tell the two Chinese versions apart for most readers. Two languages that would read the same (`en_GB` and `en_US`) also show their country. It opens without JavaScript, closes on Escape, a click elsewhere or focus leaving, and takes each theme's colours, corners and shadow in light and dark mode.
+
+### Bug Fixes
+
+* Formidable forms follow the site theme in light and dark, live and in Page Builder. A colour field shows a swatch instead of a thin line across the column; the file button takes the site's colours; fields inside a step or a fieldset are spaced like the others, and a fieldset's title reads as a group heading; the step numbers are readable in dark mode; a consent box sits beside its sentence again. In Page Builder, Formidable's actions zones, field actions and the fields a rule hides use the site's surfaces instead of light grey cards, and a field a rule hides keeps its full width.
+
+* A Formidable checkbox field with a single option, such as a consent box, shows the box beside its text, aligned with the first line, instead of above it. Its help text and validation message keep their own full-width row; checkbox and radio groups are unchanged.
+
+* In Page Builder, the main area of a page offers **Page content** only. It also showed a **New navMenuComponent** button, named after a Jahia type that has no label, which opened a picker of navigation menus that belong in the header and the footer columns. Menus stay addable there; a menu already placed in a main area still shows and can be moved. The change installs over a site that already has content.
+
+* In the content type picker, the components that go in the body of a page are grouped under **Page content** (French: **Contenu de la page**), beside Hero banner, Site header and Site footer. The group was called "Page section", a word contributors do not use; the descriptions of Columns, Tabs and the page area now say "content" too.
+
+* The sources of the Skylantern Airways demo site are in the repository, under `scripts/skylantern`: the content, the generated artwork, the seeder the pre-packaged Skylantern site is exported from, its page checks, and the site's translation glossary for ai-assisted-translations.
+
+* The release checklist names one Jahia Store submission pack per module listed on the Store (the template set, classic-travel, classic-media and classic-commerce), with the package and where each pack's screenshots are taken, so a release no longer updates the template set's pack alone
+
 ## 0.13.0
 
 ### New Features
