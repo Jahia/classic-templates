@@ -4,7 +4,7 @@ This reference describes every component of the classic-templates template set, 
 
 Every text a visitor reads on the site is content you can edit, per language: headings, button labels, link texts, copyright line, "no result" texts. The only fixed wording is a handful of labels built into the template set and translated into English, French, European Portuguese, Japanese, Chinese, Arabic and Malay (for example "Menu", "Skip to main content", and the "News", "Article" and "Topics" labels of news and articles).
 
-## Page sections
+## Page content
 
 You add these to a page's main area, inside a [Columns](columns.md) column, a [Tabs](tabs.md) tab, or inside a [Free zone](free-zone.md).
 

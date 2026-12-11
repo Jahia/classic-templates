@@ -1,0 +1,36 @@
+.scroll {
+  overflow-x: auto;
+}
+.scroll:focus-visible {
+  outline: var(--ctpl-focus-ring);
+  outline-offset: var(--ctpl-focus-offset);
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.table caption {
+  margin-block-end: var(--ctpl-space-3);
+  color: var(--ctpl-color-text-muted);
+  font-size: var(--ctpl-text-sm);
+  text-align: start;
+}
+.table th,
+.table td {
+  padding: var(--ctpl-space-2) var(--ctpl-space-3);
+  border-block-end: var(--ctpl-border-width) solid var(--ctpl-color-border);
+  text-align: end;
+  white-space: nowrap;
+}
+.table th:first-child,
+.table td:nth-child(3) {
+  text-align: start;
+}
+.table thead th {
+  font-weight: var(--ctpl-font-weight-bold);
+}
+.table tbody th {
+  font-weight: var(--ctpl-font-weight-medium);
+  white-space: normal;
+}

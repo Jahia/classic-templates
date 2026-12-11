@@ -1,6 +1,6 @@
 # classic-templates
 
-Monorepo of nine Jahia packages, one version (root `pom.xml`):
+Monorepo of ten Jahia packages, one version (root `pom.xml`):
 
 - `packages/template-set`: the classic-templates JavaScript template set (React 19, Vite),
   namespaces `ctpl` / `ctplmix`.
@@ -11,6 +11,9 @@ Monorepo of nine Jahia packages, one version (root `pom.xml`):
 - `packages/commerce`: classic-commerce, a JavaScript module on the template set (product views
   for the shopify-edp connector, product carousel, brand spotlight, gift offer, shop the look),
   namespaces `ctcm` / `ctcmmix`.
+- `packages/hospitality`: classic-hospitality, a JavaScript module on the template set (properties,
+  room types, offers, outlets with opening hours, function rooms, store directory, booking bar),
+  namespaces `cths` / `cthsmix`.
 - `packages/prepackaged-site`: the `classic-dev` demo site as a pre-packaged project, written by
   `scripts/export-prepackaged.py`.
 - `packages/prepackaged-skylantern`: the `skylantern` airline demo site (template set and

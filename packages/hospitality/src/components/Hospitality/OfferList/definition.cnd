@@ -1,0 +1,16 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A page section listing the offers on sale today (cthsmix:listScope: where to look, the property
+// to keep, the text when empty; cthsmix:listSize: how many), of one kind or all, sorted. Its
+// heading is the optional jcr:title (an h2); the cta is the "see all" link. Each offer renders with
+// its card view.
+[cths:offerList] > jnt:content, mix:title, cthsmix:pageComponent, ctplmix:sectionStyle, ctplmix:cta, cthsmix:listScope, cthsmix:listSize, jmix:list, jmix:renderableList, jmix:cache
+ - kind (string, choicelist[resourceBundle]) = 'all' autocreated < 'all', 'stay', 'dining', 'package', 'voucher', 'event', 'wedding', 'meeting', 'other'
+ - sort (string, choicelist[resourceBundle]) = 'saleEndsAsc' autocreated < 'saleEndsAsc', 'validFromAsc', 'priceAsc', 'titleAsc'

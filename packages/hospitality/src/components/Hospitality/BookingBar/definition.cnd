@@ -1,0 +1,19 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A booking form: the visitor picks one of the properties chosen here, arrival and departure dates and
+// the number of guests, and goes to that property's booking link (its call to action). The names of
+// the parameters the booking engine expects are contributed (empty = the field is not asked), with
+// the date format it reads. Without JavaScript the bar is a list of booking links.
+[cths:bookingBar] > jnt:content, mix:title, cthsmix:pageComponent, ctplmix:sectionStyle
+ - properties (weakreference, picker[type='editorial']) multiple < 'cths:property'
+ - checkInParam (string) < '[A-Za-z0-9_.-]+'
+ - checkOutParam (string) < '[A-Za-z0-9_.-]+'
+ - guestsParam (string) < '[A-Za-z0-9_.-]+'
+ - dateFormat (string, choicelist[resourceBundle]) = 'iso' autocreated < 'iso', 'dmySlash', 'mdySlash'

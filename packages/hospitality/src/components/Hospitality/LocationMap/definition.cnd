@@ -1,0 +1,17 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// Where a property is and how to get there: its address, the directions written here, and a map
+// pinning its latitude and longitude. Nothing comes from the map server until the visitor asks for
+// the map: the server renders the address, a link to the position on OpenStreetMap and a "Show the
+// map" button, and static/js/location-map.js draws the map on click.
+[cths:locationMap] > jnt:content, mix:title, cthsmix:pageComponent, ctplmix:sectionStyle
+ - property (weakreference, picker[type='editorial']) < 'cths:property'
+ - directions (string, textarea) i18n
+ - zoom (long) = 16 autocreated < '[3,19]'
