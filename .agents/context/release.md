@@ -74,15 +74,18 @@ instance (Hyper Avitron) and imports the demo sites.
 **Jahia Store submission packs**: one per module listed on the Store, each in
 `0.Modules/store-submissions/<module>/`, all brought to the release in the same session:
 
-| Pack                | Package                       | Screenshots taken on                                                       |
-| ------------------- | ----------------------------- | -------------------------------------------------------------------------- |
-| `classic-templates` | `classic-templates-X.Y.Z.tgz` | `docs/images/`                                                             |
-| `classic-travel`    | `classic-travel-X.Y.Z.tgz`    | the Skylantern pre-packaged site                                           |
-| `classic-media`     | `classic-media-X.Y.Z.tgz`     | the Orvane sites, or a scratch site from `scripts/seed-media-test-site.py` |
-| `classic-commerce`  | `classic-commerce-X.Y.Z.tgz`  | a site with shopify-edp and a test shop                                    |
+| Pack                  | Package                         | Screenshots taken on                                                       |
+| --------------------- | ------------------------------- | -------------------------------------------------------------------------- |
+| `classic-templates`   | `classic-templates-X.Y.Z.tgz`   | `docs/images/`, or the classic-dev demo site for a screen it lacks         |
+| `classic-travel`      | `classic-travel-X.Y.Z.tgz`      | the Skylantern pre-packaged site                                           |
+| `classic-media`       | `classic-media-X.Y.Z.tgz`       | the Orvane sites, or a scratch site from `scripts/seed-media-test-site.py` |
+| `classic-commerce`    | `classic-commerce-X.Y.Z.tgz`    | a site with shopify-edp and a test shop                                    |
+| `classic-hospitality` | `classic-hospitality-X.Y.Z.tgz` | a scratch site from `scripts/seed-hospitality-test-site.py`                |
 
 A package released for the first time gets its pack in that release (classic-travel, classic-media
-and classic-commerce were missed until 0.13.0). The five pre-packaged sites are not on the Store:
+and classic-commerce were missed until 0.13.0; classic-hospitality got its pack with 0.14.0, its
+first release). A scratch site is seeded with the release installed, then removed with its
+`systemsite` categories. The six pre-packaged sites are not on the Store:
 the add-on listings point to them. Each pack is checked like the template set's below: the release
 asset, the change log, the screenshot rows matching the files, no em or en dash.
 

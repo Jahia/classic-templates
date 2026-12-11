@@ -48,8 +48,8 @@ set (Site settings > Modules, or the provisioning API: `- enable: "classic-hospi
 
 ### Offers
 
-An offer has two periods. The **sale** (Sale starts, Sale ends) is when it is listed and can be
-bought; the **validity** (Valid from, Valid to) is when it can be used, so a buffet can be sold in
+An offer has two periods. The **sale** (On sale from, On sale until) is when it is listed and can
+be bought; the **validity** (Valid from, Valid until) is when it can be used, so a buffet can be sold in
 December for February. Offer lists show an offer during its sale only, and never once its validity
 is over; the offer's own page stays reachable and says "This offer has ended." or "This offer is not
 on sale yet." Offer views and lists are cached for an hour at most, so an offer enters and leaves
@@ -61,8 +61,8 @@ out, and an offer says when visitors stop or start seeing it.
 Add the services of an outlet in jContent, under the outlet: a name, the days it runs (none ticked
 means every day) and the opening and closing times (24-hour `HH:MM`). The outlet's page lists them
 in the visitor's language ("Monday to Friday: 12:00 PM to 2:30 PM") and writes them as structured
-opening hours in its JSON-LD. **Hours note** holds what the services cannot say ("Closed for lunch on
-public holidays").
+opening hours in its JSON-LD. **Note on opening hours** holds what the services cannot say ("Closed
+for lunch on public holidays").
 
 ### Function rooms
 
