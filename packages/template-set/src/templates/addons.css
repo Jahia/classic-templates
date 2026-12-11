@@ -170,6 +170,21 @@
   background: none;
   accent-color: var(--ctpl-color-action);
 }
+/* A checkbox field with a single option (a consent box) has no group item: Formidable renders the
+   input, its label, the help and later the validation message straight in the field group. The box
+   goes beside its label, centred on the first line of text; help and message take the full row. */
+.ctpl-addon .fmdb-form-group:has(> .fmdb-form-control:is([type="radio"], [type="checkbox"])) {
+  grid-template-columns: auto 1fr;
+  column-gap: var(--ctpl-space-2);
+}
+.ctpl-addon .fmdb-form-group > .fmdb-form-control:is([type="radio"], [type="checkbox"]) {
+  margin-block-start: calc((1lh - 1.25em) / 2);
+}
+.ctpl-addon
+  .fmdb-form-group:has(> .fmdb-form-control:is([type="radio"], [type="checkbox"]))
+  > :not(.fmdb-form-control, .fmdb-checkbox-label, .fmdb-radio-label) {
+  grid-column: 1 / -1;
+}
 /* A consent field (formidable-extended-inputs) lays itself out, the box beside its sentence and the
    terms link under the sentence: the group grid above put the box, the sentence and the link on
    three rows. Its indent follows the box size set above, not the module's 1.5rem. */
@@ -180,7 +195,9 @@
 .ctpl-addon .fmdbext-consent .fmdbext-consent-input {
   margin-block-start: 0.125em;
 }
-.ctpl-addon .fmdbext-consent :is(.fmdbext-consent-terms-link, .fmdb-form-help, .fmdbext-edit-warning) {
+.ctpl-addon
+  .fmdbext-consent
+  :is(.fmdbext-consent-terms-link, .fmdb-form-help, .fmdbext-edit-warning) {
   margin-inline-start: calc(1.25rem + var(--ctpl-space-2));
 }
 .ctpl-addon .fmdb-message-success {
