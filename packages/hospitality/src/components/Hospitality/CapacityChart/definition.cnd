@@ -1,0 +1,13 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A page section comparing the function rooms found (cthsmix:listScope) in one table: area,
+// dimensions and the capacity of each seating layout, one column per layout that at least one room
+// offers. Its heading is the optional jcr:title; the cta is an enquiry link.
+[cths:capacityChart] > jnt:content, mix:title, cthsmix:pageComponent, ctplmix:sectionStyle, ctplmix:cta, cthsmix:listScope, jmix:list, jmix:renderableList, jmix:cache

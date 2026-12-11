@@ -9,13 +9,13 @@ preview with an image when they are shared (Open Graph, Twitter card).
 
 ![The demo home page in the Classic theme](docs/images/home.png)
 
-> **Latest release:** [0.12.0](https://github.com/Jahia/classic-templates/releases/tag/0_12_0) (November 2026).
+> **Latest release:** [0.13.0](https://github.com/Jahia/classic-templates/releases/tag/0_13_0) (November 2026).
 > Every version is described in the [changelog](CHANGELOG.md); `main` holds the next version in
 > development.
 
 ## What is in this repository
 
-The repository holds seven packages, built together and released at the same version.
+The repository holds eleven packages, built together and released at the same version.
 
 | Package                                                                     | Maven coordinates                                                                            | What it is                                                                                                                                                                                                                                                                              |
 | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -26,6 +26,9 @@ The repository holds seven packages, built together and released at the same ver
 | [`packages/prepackaged-skylantern`](packages/prepackaged-skylantern/)       | `org.jahia.community:skylantern-prepackaged-website` (`.jar`, and an `import` `.zip`)        | The `skylantern` demo site (Skylantern Airways, a fictional airline) as a **pre-packaged project**: 36 pages in English and French with destinations and fares from classic-travel, ready to import from Administration                                                                 |
 | [`packages/prepackaged-orvane-signal`](packages/prepackaged-orvane-signal/) | `org.jahia.community:orvane-signal-prepackaged-website` (`.jar`, and an `import` `.zip`)     | The `orvane-signal` demo site (the editorial hub of Orvane, a fictional media group) as a **pre-packaged project**: 45 pages in English and French with classic-media stories, people, videos and podcasts, and the add-on modules it shows                                             |
 | [`packages/prepackaged-orvane-live`](packages/prepackaged-orvane-live/)     | `org.jahia.community:orvane-live-prepackaged-website` (`.jar`, and an `import` `.zip`)       | The `orvane-live` demo site (Orvane's annual convention) as a **pre-packaged project**: 27 pages in English and French with the classic-media agenda, speakers and key dates; import it with Orvane Signal                                                                              |
+| [`packages/prepackaged-orvane-portal`](packages/prepackaged-orvane-portal/) | `org.jahia.community:orvane-portal-prepackaged-website` (`.jar`, and an `import` `.zip`)     | The `orvane-portal` demo site (the gated portal of Orvane's photo and video suppliers) as a **pre-packaged project**, with the classic-media briefs and submissions                                                                                                                     |
+| [`packages/commerce`](packages/commerce/)                                   | `org.jahia.modules.javascript:classic-commerce` (`.tgz`)                                     | The **classic-commerce** module: product views, product carousels, brand spotlight, gift offer, shop the look and the bag (checkout in the shop), on products from the shopify-edp connector, for sites built on the template set                                                       |
+| [`packages/hospitality`](packages/hospitality/)                             | `org.jahia.modules.javascript:classic-hospitality` (`.tgz`)                                  | The **classic-hospitality** module: properties, room types, offers, restaurants and spas with opening hours, function rooms with a capacity chart, a store directory and a booking bar, for hotel, resort and mall sites built on the template set                                      |
 | [`packages/prepackaged-kestrel`](packages/prepackaged-kestrel/)             | `org.jahia.community:kestrel-bay-prepackaged-website` (`.jar`, and an `import` `.zip`)       | The `kestrel-bay` demo site (Kestrel Bay Wealth, a fictional Hong Kong wealth manager) as a **pre-packaged project**: 12 pages in English, Traditional and Simplified Chinese with blocks that differ by language, rights by section and a publication workflow; the template set alone |
 
 Shared at the root: the documentation for editors and administrators ([`docs/`](docs/README.md)),
@@ -45,6 +48,9 @@ Jahia 8.2.1.0 or later with `javascript-modules-engine` 1.3 or later.
   **classic-travel** on a site that uses the template set. See the [classic-travel README](packages/travel/README.md).
 - **classic-media.** Install `classic-media-<version>.tgz` next to the template set, then enable
   **classic-media** on a site that uses the template set. See the [classic-media README](packages/media/README.md).
+- **classic-hospitality.** Install `classic-hospitality-<version>.tgz` next to the template set, then
+  enable **classic-hospitality** on a site that uses the template set. See the
+  [classic-hospitality README](packages/hospitality/README.md).
 - **Pre-packaged demo site.** Install the template set and
   `classic-templates-prepackaged-website-<version>.jar` (both on the
   [GitHub releases](https://github.com/Jahia/classic-templates/releases)), then in Administration >
@@ -81,9 +87,11 @@ instance. They need Python 3 and Pillow, and read `JAHIA_URL` and `JAHIA_USER` (
 | `python3 scripts/seed-addons.py --contact-only --site classic-dev`               | Enables Formidable on a site and adds a contact form to its contact page                                                                                                                                                                                                                                               |
 | `python3 scripts/seed-media-test-site.py`                                        | Builds the `ctmd-test` site: classic-media people, stories of every format, an event with sessions, story feeds, an agenda, a speaker gallery and key dates, in English and French                                                                                                                                     |
 | `python3 scripts/seed-travel-test-site.py`                                       | Builds the `ctrv-test` site: classic-travel destinations, fare offers, a fare list, a destination grid and travel tools, in English and French                                                                                                                                                                         |
+| `python3 scripts/seed-hospitality-test-site.py`                                  | Builds the `cths-test` site (fictional): classic-hospitality properties, rooms, offers, a restaurant with its hours, function rooms, stores, a booking bar, an offer list, a capacity chart and a store directory, in English and French                                                                               |
+| `python3 scripts/skylantern/seed-airline.py`                                     | Builds the `skylantern` demo site: Skylantern Airways, a fictional airline in English and French on classic-templates and classic-travel, the source of the Skylantern pre-packaged site ([its README](scripts/skylantern/README.md), with the site's translation glossary)                                            |
 | `python3 scripts/export-prepackaged.py`                                          | Exports `classic-dev` into `packages/prepackaged-site/src/main/classic-dev/`, keeping the template set's content only (`--check` tells whether the committed export is up to date)                                                                                                                                     |
 | `python3 scripts/export-prepackaged.py --site orvane-signal` (and `orvane-live`) | Exports an Orvane site into `packages/prepackaged-orvane-<site>/src/main/<site>/`, keeping the content of the template set, classic-media and the add-on modules the site shows (the sites are seeded from their own demo repository)                                                                                  |
-| `python3 scripts/export-prepackaged.py --site skylantern`                        | Exports `skylantern` into `packages/prepackaged-skylantern/src/main/skylantern/`, keeping the content of the template set and classic-travel (the site itself is seeded from its own demo repository)                                                                                                                  |
+| `python3 scripts/export-prepackaged.py --site skylantern`                        | Exports `skylantern` into `packages/prepackaged-skylantern/src/main/skylantern/`, keeping the content of the template set and classic-travel (the site itself is seeded by `scripts/skylantern/seed-airline.py`)                                                                                                       |
 | `python3 scripts/export-prepackaged.py --site kestrel-bay`                       | Exports `kestrel-bay` into `packages/prepackaged-kestrel/src/main/kestrel-bay/`, keeping the content of the template set: users left out, the personalised hero as its default version (the site itself is seeded from its own demo repository)                                                                        |
 
 ## Documentation
@@ -108,7 +116,7 @@ To build: Node.js 22 and Yarn 4 (pinned in `.yarn/releases`; enable it with `cor
 and for the Maven build Java 17 and Maven 3.9.
 
 ```bash
-mvn clean install   # the seven packages, as the CI builds them
+mvn clean install   # the eleven packages, as the CI builds them
 ```
 
 | Artifact                                                                                                                        | Package                             |
@@ -120,6 +128,7 @@ mvn clean install   # the seven packages, as the CI builds them
 | `packages/prepackaged-skylantern/target/skylantern-prepackaged-website-<version>.jar`                                           | Skylantern site (module)            |
 | `packages/prepackaged-skylantern/target/prepackaged/skylantern.zip` (classifier `import`)                                       | Skylantern site (import)            |
 | `packages/media/target/classic-media-<version>.tgz`                                                                             | classic-media                       |
+| `packages/hospitality/target/classic-hospitality-<version>.tgz`                                                                 | classic-hospitality                 |
 | `packages/prepackaged-orvane-signal/target/orvane-signal-prepackaged-website-<version>.jar` and `prepackaged/orvane-signal.zip` | Orvane Signal site (module, import) |
 | `packages/prepackaged-orvane-live/target/orvane-live-prepackaged-website-<version>.jar` and `prepackaged/orvane-live.zip`       | Orvane Live site (module, import)   |
 | `packages/prepackaged-kestrel/target/kestrel-bay-prepackaged-website-<version>.jar` and `prepackaged/kestrel-bay.zip`           | Kestrel Bay site (module, import)   |
@@ -146,6 +155,7 @@ packages/
   prepackaged-site/   the classic-dev export (src/main/classic-dev/), its label, pom.xml
   prepackaged-skylantern/  the skylantern export (src/main/skylantern/), its label, pom.xml
   media/              classic-media: src/, settings/, static/, its build checks (scripts/), pom.xml
+  hospitality/        classic-hospitality: src/, settings/, static/, its build checks (scripts/), pom.xml
   prepackaged-orvane-signal/, prepackaged-orvane-live/  the two Orvane exports, pom.xml
   prepackaged-kestrel/  the kestrel-bay export (src/main/kestrel-bay/), its label, pom.xml
 scripts/              demo seeding and the pre-packaged site export
@@ -162,7 +172,8 @@ build, Maven build, unit tests, lint, Prettier, CND lint, tokens, contrast, stat
 (Semgrep), Cypress, and the accessibility and SEO review of the demo pages in every theme and
 scheme. The design decisions are recorded in
 [`.agents/context/architecture.md`](.agents/context/architecture.md) (template set) and
-[`.agents/context/travel.md`](.agents/context/travel.md) (classic-travel).
+[`.agents/context/travel.md`](.agents/context/travel.md) (classic-travel) and
+[`.agents/context/hospitality.md`](.agents/context/hospitality.md) (classic-hospitality).
 
 ### Tests
 
@@ -175,7 +186,8 @@ JAHIA_URL=http://localhost:8080 SUPER_USER_PASSWORD=root1234 yarn e2e:ci
 Each suite (smoke, foundations, chrome, content, sections, editorial) creates its own site on the
 template set, covers the happy path, authorization and edge cases, and deletes the site afterwards.
 In CI the suites run through the shared Jahia integration-test workflow, which installs every
-SNAPSHOT package the build produced (`tests/provisioning-manifest-build.yml`), on every change to the
+SNAPSHOT package the build produced (`tests/provisioning-manifest-build.yml`, which also installs the
+shopify-edp release that classic-commerce and its specs need), on every change to the
 code, and nightly against the release and snapshot Jahia images with the latest published snapshots
 of the template set, classic-travel and classic-media (`tests/provisioning-manifest-snapshot.yml`; a
 package the specs use and the manifest leaves out fails every night).
@@ -200,7 +212,7 @@ branch's build, which Jahia then refuses to start again.
 
 ## Releases
 
-The seven packages share one version, set in the root `pom.xml`; a release publishes all seven.
+The eleven packages share one version, set in the root `pom.xml`; a release publishes all eleven.
 The changelog is written with chachalog: every change
 adds a fragment under `.chachalog/` (see `.github/instructions/changelog.instructions.md`), and the
 release turns the fragments into a section of [CHANGELOG.md](CHANGELOG.md). classic-travel's history

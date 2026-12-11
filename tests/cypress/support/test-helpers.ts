@@ -116,7 +116,7 @@ export const addContent = (
     name: string,
     primaryNodeType: string,
     i18nProps: Record<string, { en: string; fr: string }>,
-    props: { name: string; value: string; type?: string; language?: string }[] = [],
+    props: { name: string; value?: string; values?: string[]; type?: string; language?: string }[] = [],
     mixins: string[] = [],
 ) =>
     addNode({

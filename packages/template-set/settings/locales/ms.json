@@ -1,0 +1,208 @@
+{
+  "pageNotes": {
+    "chromeLocked": "Pengepala dan pengaki dikongsi oleh setiap halaman: ia disunting pada laman utama, bukan di sini.",
+    "noDescription": "Halaman ini tiada keterangan sendiri: enjin carian dan pautan yang dikongsi menggunakan keterangan laman. Tambah keterangan dalam sifat halaman (Description).",
+    "longTitle": "Tajuk pelayar “{{title}}” mempunyai {{count}} aksara: hasil carian memaparkan kira-kira {{max}}. Tajuk halaman yang lebih pendek dapat dibaca sepenuhnya.",
+    "noIndex": "Laman ini meminta enjin carian supaya tidak mengindeksnya (tetapan laman): halaman ini tidak muncul dalam hasil carian.",
+    "hiddenTitle": "Tajuk halaman disembunyikan pada skrin: pembaca skrin dan enjin carian masih membacanya, jadi sepanduk utama patut menyatakan perkara yang sama."
+  },
+  "reference": {
+    "reused": "Kandungan guna semula: “{{title}}” ({{site}}). Ia disunting di tempat asalnya, dan setiap perubahan dipaparkan di semua tempat ia diguna semula ({{count}} tempat).",
+    "unpublished": "Kandungan guna semula ini belum diterbitkan: pelawat tidak melihat apa-apa di sini sehingga ia diterbitkan.",
+    "missing": "Kandungan guna semula ini tidak lagi wujud, atau anda tidak boleh membacanya: tiada apa-apa dipaparkan di sini di laman langsung. Buang rujukan ini atau pilih item lain."
+  },
+  "editNote": {
+    "a11y": "Kebolehcapaian:"
+  },
+  "layout": {
+    "skipToContent": "Langkau ke kandungan utama"
+  },
+  "link": {
+    "noTarget": "Tiada sasaran pautan dalam bahasa ini",
+    "newTab": "dibuka dalam tab baharu",
+    "untitled": "Pautan tanpa tajuk"
+  },
+  "nav": {
+    "main": "Navigasi utama",
+    "menu": "Menu",
+    "submenu": "Tunjukkan submenu {{title}}",
+    "customMenuUnavailable": "Pengepala ini menggunakan menu tersuai yang tidak dapat dibaca (dipadam, belum diterbitkan, atau modul Menu Manager tiada): pelawat melihat pepohon halaman."
+  },
+  "lang": {
+    "label": "Bahasa"
+  },
+  "account": {
+    "signIn": "Log masuk",
+    "register": "Daftar",
+    "signOut": "Log keluar",
+    "signedInAs": "Log masuk sebagai"
+  },
+  "signin": {
+    "formLabel": "Log masuk",
+    "username": "E-mel atau nama pengguna",
+    "usernameHint": "Alamat e-mel yang anda gunakan semasa mendaftar, atau nama pengguna anda.",
+    "password": "Kata laluan",
+    "submit": "Log masuk",
+    "submitting": "Sedang log masuk...",
+    "rejected": "E-mel, nama pengguna atau kata laluan tidak betul. Semak dan cuba lagi.",
+    "unknown": "Log masuk tidak berjaya. Cuba lagi sebentar lagi.",
+    "signedInAs": "Anda telah log masuk sebagai {{name}}.",
+    "continue": "Teruskan"
+  },
+  "members": {
+    "badge": "Ahli sahaja",
+    "title": "Ahli sahaja",
+    "newsNotice": "Berita ini dikhaskan untuk ahli. Log masuk untuk terus membaca.",
+    "articleNotice": "Artikel ini dikhaskan untuk ahli. Log masuk untuk terus membaca.",
+    "pageNotice": "Halaman ini dikhaskan untuk ahli. Log masuk untuk melihatnya.",
+    "editNote": "Ahli sahaja: pelawat yang belum log masuk melihat petikan, perenggan pembukaan isi kandungan, kemudian notis dengan borang log masuk dan pautan untuk mendaftar.",
+    "pageEditNote": "Halaman ahli sahaja: pelawat yang belum log masuk melihat tajuk, notis dan borang log masuk, bukan bahagian di bawah.",
+    "register": "Cipta akaun",
+    "orSignIn": "atau log masuk di bawah jika anda sudah mempunyai akaun.",
+    "newsNoticeRegister": "Berita ini dikhaskan untuk ahli. Log masuk atau cipta akaun untuk terus membaca.",
+    "articleNoticeRegister": "Artikel ini dikhaskan untuk ahli. Log masuk atau cipta akaun untuk terus membaca."
+  },
+  "links": {
+    "label": "Pautan",
+    "social": "Media sosial"
+  },
+  "image": {
+    "missing": "Tiada imej dipilih",
+    "noTitle": "Imej ini tiada tajuk dalam pustaka media, jadi ia tiada teks alternatif."
+  },
+  "cta": {
+    "noLabel": "Label butang tiada",
+    "noLink": "Butang ini ada label tetapi tiada pautan: pilih halaman atau alamat web, atau kosongkan label.",
+    "audience": {
+      "guests": "Dipaparkan hanya kepada pelawat yang belum log masuk.",
+      "members": "Dipaparkan hanya kepada pelawat yang telah log masuk."
+    }
+  },
+  "editorial": {
+    "news": "Berita",
+    "article": "Artikel",
+    "by": "Oleh {{author}}",
+    "readingTime_one": "{{count}} minit bacaan",
+    "readingTime_other": "{{count}} minit bacaan",
+    "topics": "Topik",
+    "noTitle": "Tiada tajuk dalam bahasa ini: item ini tidak disenaraikan.",
+    "tags": "Tag"
+  },
+  "query": {
+    "summary": "Menyenaraikan {{type}} di bawah {{start}}, {{order}}, sehingga {{max}}.",
+    "newest": "terbaharu dahulu",
+    "oldest": "terlama dahulu",
+    "empty": "Belum ada apa-apa untuk dipaparkan.",
+    "startMissing": "Folder permulaan ditetapkan tetapi tidak ditemui di sini (dipadam, atau belum diterbitkan): senarai tidak memaparkan apa-apa di laman langsung.",
+    "invalidType": "Jenis kandungan ini tidak boleh disenaraikan.",
+    "sort": {
+      "publicationDate": "tarikh penerbitan",
+      "jcr_created": "tarikh dicipta",
+      "jcr_lastModified": "pengubahsuaian terakhir",
+      "jcr_title": "tajuk"
+    },
+    "layout": {
+      "grid": "kad",
+      "list": "senarai ringkas"
+    },
+    "itemLabel": {
+      "none": "tiada",
+      "type": "jenis kandungan",
+      "category": "kategori pertama, jika tiada, jenis kandungan"
+    },
+    "panel": {
+      "type": "Kandungan",
+      "start": "Di bawah",
+      "sort": "Isihan",
+      "max": "Maksimum",
+      "display": "Paparan",
+      "itemLabel": "Label item",
+      "categories": "Kategori",
+      "allCategories": "semua kategori",
+      "withSubcategories_one": "({{count}} kategori dengan subkategori)",
+      "withSubcategories_other": "({{count}} kategori dengan subkategori)",
+      "excluded": "Dikecualikan",
+      "none": "tiada",
+      "found": "Ditemui",
+      "foundValue": "{{shown}} dipaparkan daripada {{matching}}{{more}} yang sepadan",
+      "skipped": "Ditinggalkan",
+      "skippedValue": "{{excluded}} dikecualikan, {{untranslated}} tidak diterjemah ke {{language}}",
+      "openInJContent": "Buka dalam jContent (tab baharu)",
+      "query": "Pertanyaan JCR-SQL2"
+    },
+    "aToZ": "A hingga Z",
+    "zToA": "Z hingga A"
+  },
+  "breadcrumb": {
+    "label": "Jejak navigasi",
+    "home": "Laman Utama",
+    "noListingPage": "Jejak navigasi ini melangkau halaman yang menyenaraikan item ini. Untuk memaparkannya, pilih halaman itu pada folder kandungan item, dalam tetapan Listing page."
+  },
+  "cards": {
+    "teaserMissing": "Pilih berita atau artikel untuk dipaparkan dalam kad ini.",
+    "noTitle": "Kad ini tiada tajuk dalam bahasa ini: ia tidak memaparkan tajuk.",
+    "logoMissing": "Logo ini tiada imej: ia tidak dipaparkan.",
+    "teaserNotInLogos": "Kad item sedia ada tidak dipaparkan dalam jalur logo."
+  },
+  "figures": {
+    "noValue": "Angka ini tiada nilai dalam bahasa ini: ia tidak dipaparkan."
+  },
+  "quote": {
+    "empty": "Petikan ini tiada teks dalam bahasa ini: ia tidak dipaparkan."
+  },
+  "richText": {
+    "headingsRenumbered": "Tajuk dalam teks ini menggunakan tahap 1 atau melangkau satu tahap: ia dinomborkan semula supaya rangka halaman kekal lengkap. Mulakan bahagian utama teks dengan Tajuk 2 dan turun satu tahap pada satu masa.",
+    "imageWithoutAlt": "Satu imej dalam teks ini tiada teks alternatif: sunting imej itu dalam editor teks kaya dan terangkannya, atau tandakannya sebagai hiasan dengan teks kosong.",
+    "table": "Jadual",
+    "tableNumbered": "Jadual {{number}}",
+    "tableWithoutCaption": "Satu jadual dalam teks ini tiada kapsyen: tambah kapsyen dalam editor teks kaya (sifat jadual). Kapsyen menamakan jadual untuk pembaca skrin."
+  },
+  "accordion": {
+    "expandAll": "Kembangkan semua",
+    "collapseAll": "Kuncupkan semua",
+    "noTitle": "Entri ini tiada tajuk dalam bahasa ini: ia tidak dipaparkan."
+  },
+  "tabs": {
+    "noTitle": "Tab ini tiada label dalam bahasa ini: tab ini dan kandungannya tidak dipaparkan."
+  },
+  "notice": {
+    "label": "Kemas kini terkini",
+    "dismiss": "Sembunyikan kemas kini ini"
+  },
+  "carousel": {
+    "label": "Sorotan",
+    "roleDescription": "karusel",
+    "slideRole": "slaid",
+    "slideOf": "Slaid {{index}} daripada {{total}}",
+    "previous": "Slaid sebelumnya",
+    "next": "Slaid seterusnya",
+    "pause": "Jeda",
+    "play": "Main",
+    "empty": "Belum ada slaid: tambah sepanduk utama pada karusel ini, satu bagi setiap slaid.",
+    "editStacked": "Setiap slaid dipaparkan di sini, satu di bawah yang lain. Pelawat melihat satu slaid pada satu masa, dengan butang untuk beralih antara slaid."
+  },
+  "search": {
+    "label": "Cari dalam laman",
+    "submit": "Cari",
+    "toggle": "Cari",
+    "suggestions": "Cadangan",
+    "suggestionCount_one": "{{count}} cadangan tersedia",
+    "suggestionCount_other": "{{count}} cadangan tersedia",
+    "for": "Cari “{{words}}”",
+    "noPage": "Kotak carian dihidupkan, tetapi pengepala tidak menamakan halaman Carian: pilih satu dalam tetapan pengepala. Pelawat tidak melihat kotak carian sehingga itu."
+  },
+  "network": {
+    "label": "Laman kami",
+    "empty": "Tambah pautan ke laman utama setiap laman dalam kumpulan."
+  },
+  "consent": {
+    "label": "Pilihan privasi",
+    "editHint": "Pelawat melihat sepanduk ini sehingga mereka menerima atau menolak, dan butang tetapan selepas pengaki membukanya semula. Untuk tidak menjejak apa-apa sebelum mereka menerima, matikan penjejakan pada laman (jExperience: nyahaktifkan pelaksanaan JavaScript pada laman, untuk semua halaman).",
+    "missingLabels": "Sepanduk ini tidak dipaparkan di laman langsung: berikan label terima, label tolak dan label tetapan."
+  },
+  "visibilityNote": {
+    "separator": ", ",
+    "shownOnly": "Dipaparkan dalam {{shown}} sahaja: disembunyikan dalam {{hidden}} (Visibility).",
+    "hiddenEverywhere": "Dimatikan dalam setiap bahasa (Visibility): tiada pelawat melihatnya."
+  }
+}

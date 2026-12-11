@@ -1,0 +1,25 @@
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+<j = 'http://www.jahia.org/jahia/1.0'>
+<jcr = 'http://www.jcp.org/jcr/1.0'>
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
+<ctplmix = 'http://www.jahia.org/classic-templates/mix/1.0'>
+<cths = 'http://www.jahia.org/classic-hospitality/nt/1.0'>
+<cthsmix = 'http://www.jahia.org/classic-hospitality/mix/1.0'>
+
+// A meeting or event room of a property, stored in a content folder: area in square metres, its
+// dimensions as written ("30 m x 20 m"), where it is, and its capacity for each seating layout (a
+// layout left empty is not offered). Rendered as a card, and as a row of the capacity chart.
+[cths:functionRoom] > jnt:content, mix:title, jmix:editorialContent, cthsmix:component, ctplmix:listable, ctplmix:media, cthsmix:ofProperty
+ - teaser (string, textarea) i18n
+ - location (string) i18n
+ - area (double) < '(0,)'
+ - dimensions (string) i18n
+ - theatre (long) < '[1,)'
+ - classroom (long) < '[1,)'
+ - banquet (long) < '[1,)'
+ - cluster (long) < '[1,)'
+ - reception (long) < '[1,)'
+ - boardroom (long) < '[1,)'
+ - hollowSquare (long) < '[1,)'
+ - uShape (long) < '[1,)'

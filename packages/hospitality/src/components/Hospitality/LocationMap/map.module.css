@@ -1,0 +1,107 @@
+.layout {
+  display: grid;
+  gap: var(--ctpl-space-4) var(--ctpl-space-8);
+}
+@media (min-width: 64rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: start;
+  }
+  .title {
+    grid-column: 1 / -1;
+  }
+}
+.title {
+  margin: 0;
+}
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ctpl-space-2);
+}
+.details > * {
+  margin: 0;
+}
+.name {
+  font-weight: var(--ctpl-font-weight-bold);
+}
+.address {
+  font-style: normal;
+}
+.directions {
+  color: var(--ctpl-color-text-muted);
+  white-space: pre-line;
+}
+.map {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ctpl-space-2);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ctpl-space-3) var(--ctpl-space-5);
+  align-items: center;
+}
+.show {
+  min-height: 2.75rem;
+  padding: var(--ctpl-space-2) var(--ctpl-space-5);
+  border: var(--ctpl-border-width) solid var(--ctpl-color-action);
+  border-radius: var(--ctpl-radius-sm);
+  background: var(--ctpl-color-action);
+  color: var(--ctpl-color-text-on-action);
+  font: inherit;
+  font-weight: var(--ctpl-font-weight-bold);
+  cursor: pointer;
+}
+.show[hidden] {
+  display: none;
+}
+.show:disabled {
+  cursor: progress;
+}
+.show:focus-visible,
+.open:focus-visible,
+.canvas:focus-visible {
+  outline: var(--ctpl-focus-ring);
+  outline-offset: var(--ctpl-focus-offset);
+}
+.open {
+  color: var(--ctpl-color-link);
+}
+.source {
+  margin: 0;
+  color: var(--ctpl-color-text-muted);
+  font-size: var(--ctpl-text-sm);
+}
+.error {
+  margin: 0;
+  color: var(--ctpl-color-danger);
+  font-weight: var(--ctpl-font-weight-medium);
+}
+.error:empty {
+  display: none;
+}
+.canvas {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 28rem;
+  border: var(--ctpl-border-width) solid var(--ctpl-color-border);
+  border-radius: var(--ctpl-radius-md);
+  background: var(--ctpl-color-surface-sunken);
+}
+.canvas[hidden] {
+  display: none;
+}
+.pin {
+  color: var(--ctpl-color-action);
+  filter: drop-shadow(var(--ctpl-shadow-sm));
+}
+.pin svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.pin circle {
+  fill: var(--ctpl-color-text-on-action);
+}

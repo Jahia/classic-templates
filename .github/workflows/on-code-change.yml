@@ -43,7 +43,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [template-set, travel, media]
+        package: [template-set, travel, media, hospitality]
     defaults:
       run:
         working-directory: packages/${{ matrix.package }}
