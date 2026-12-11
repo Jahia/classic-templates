@@ -3,6 +3,7 @@ import ar from "../../settings/locales/ar.json";
 import en from "../../settings/locales/en.json";
 import fr from "../../settings/locales/fr.json";
 import ja from "../../settings/locales/ja.json";
+import ms from "../../settings/locales/ms.json";
 import pt from "../../settings/locales/pt.json";
 import zh from "../../settings/locales/zh.json";
 
@@ -35,6 +36,7 @@ describe.each([
   ["ja", ja],
   ["zh", zh],
   ["ar", ar],
+  ["ms", ms],
 ] as const)("%s.json against en.json", (language, locale) => {
   const all = flatten(locale);
   const entries = all.filter(([key]) => !EXTRA_PLURAL.test(key));
