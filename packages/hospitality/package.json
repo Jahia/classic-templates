@@ -1,6 +1,6 @@
 {
   "name": "classic-hospitality",
-  "version": "0.14.0-SNAPSHOT",
+  "version": "0.14.0",
   "description": "Hospitality content types (properties, room types, offers, outlets, function rooms, mall stores and their lists, booking bar) for sites built on the classic-templates template set",
   "license": "MIT",
   "type": "module",
